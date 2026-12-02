@@ -1,5 +1,7 @@
 <template>
-  <header class="nav-header">
+  <header
+    class="nav-header"
+    :style="groundStyle">
     <div class="container-col-2">
       <router-link 
         class="inline-block"
