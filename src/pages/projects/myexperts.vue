@@ -360,7 +360,7 @@ export default {
 
   &__goal-icon {
     @apply flex items-center justify-center;
-    @apply w-10 h-10 rounded-full bg-gold-50 text-white;
+    @apply w-10 h-10 rounded-full bg-gold-50 text-white text-2xl leading-none;
   }
 
   &__img {
