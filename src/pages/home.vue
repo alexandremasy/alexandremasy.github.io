@@ -87,7 +87,7 @@
             <div class="project__content flow">
               <div class="flow-xs2">
                 <div class="project__name">International Duty Free</div>
-                <div class="project__about">Experience Design - Multi-stakeholder</div>
+                <div class="project__about">Experience Design - Stakeholder Alignment</div>
               </div>
 
               <a href="#" class="link -orange">Premium e-shop on the go.</a>
@@ -109,7 +109,7 @@
             <div class="project__content flow">
               <div class="flow-xs2">
                 <div class="project__name">La Cité des Métiers - Brussels</div>
-                <div class="project__about">Product - Design Methodology - Coaching</div>
+                <div class="project__about">Experience Design - Design Methodology - Coaching</div>
               </div>
 
               <a href="#" class="link -blue">Get back to school.</a>
