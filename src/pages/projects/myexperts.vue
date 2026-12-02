@@ -36,36 +36,36 @@
     <!-- Hero: the new home, mobile and desktop -->
     <figure class="myexperts__showcase">
       <div class="container">
-        <div class="myexperts__band">
-          <img class="myexperts__mobile" src="/statics/projects/myexperts/hero-mobile.png" alt="The new MyExperts home on mobile">
-          <img class="myexperts__desktop" src="/statics/projects/myexperts/hero-desktop.png" alt="The new MyExperts home on desktop">
+        <div class="myexperts__band myexperts__band--animated">
+          <img class="myexperts__mobile" src="/statics/projects/myexperts/hero-mobile-full.jpg" alt="The new MyExperts home on mobile">
+          <img class="myexperts__desktop" src="/statics/projects/myexperts/hero-desktop-full.jpg" alt="The new MyExperts home on desktop">
         </div>
-        <figcaption class="myexperts__legend">The new MyExperts home</figcaption>
+        <figcaption class="myexperts__legend body4 text-light-40 text-center">The new MyExperts home</figcaption>
       </div>
     </figure>
 
     <!-- Challenges -->
     <section>
       <div class="container flow-s">
-        <p class="h2 md:text-5xl">
+        <p class="h1">
           <span class="text-light-60">Only a fraction of eligible clients had joined the platform, and most of those read it as a newsletter.</span>
           <span class="block text-light-90">They came from the email, read one article and left.</span>
         </p>
 
         <div class="flow-xs">
-          <h2 class="myexperts__label">The business wanted</h2>
+          <h2 class="h3 text-light-80">The business wanted</h2>
           <ul class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12">
             <li class="myexperts__goal">
               <div class="myexperts__goal-icon"><icon glyph="users" /></div>
-              <p class="body1 text-light-80">More clients using the platform, and coming back to it.</p>
+              <p class="body2 text-light-60">More clients using the platform, and coming back to it.</p>
             </li>
             <li class="myexperts__goal">
               <div class="myexperts__goal-icon"><icon glyph="chart-bar" /></div>
-              <p class="body1 text-light-80">Clients confident in their investment choices.</p>
+              <p class="body2 text-light-60">Clients confident in their investment choices.</p>
             </li>
             <li class="myexperts__goal">
               <div class="myexperts__goal-icon"><icon glyph="calendar" /></div>
-              <p class="body1 text-light-80">Advisors with more time to sell, thanks to better-informed clients.</p>
+              <p class="body2 text-light-60">Advisors with more time to sell, thanks to better-informed clients.</p>
             </li>
           </ul>
         </div>
@@ -101,7 +101,7 @@
               <img class="myexperts__img myexperts__item md:px-[3.7%]" src="/statics/projects/myexperts/case-ageing.png" alt="An ageing audience">
             </div>
           </div>
-          <figcaption class="myexperts__legend">What clients did, who was missing, an ageing audience</figcaption>
+          <figcaption class="myexperts__legend body4 text-light-40 text-center">What clients did, who was missing, an ageing audience</figcaption>
         </figure>
       </div>
     </section>
@@ -130,13 +130,13 @@
             </div>
             <div class="myexperts__group md:flex md:flex-row md:justify-between md:gap-4">
               <img class="myexperts__img myexperts__item myexperts__item--production" src="/statics/projects/myexperts/tangible-production.png" alt="Production journey">
-              <div class="myexperts__group md:flex md:justify-around md:gap-4 md:w-[30%]">
+              <div class="myexperts__phones md:w-[30%]">
                 <img class="myexperts__img myexperts__item myexperts__item--phone" src="/statics/projects/myexperts/tangible-mobile-1.png" alt="Mobile prototype">
                 <img class="myexperts__img myexperts__item myexperts__item--phone" src="/statics/projects/myexperts/tangible-mobile-2.png" alt="Mobile prototype">
               </div>
             </div>
           </div>
-          <figcaption class="myexperts__legend">From customer journeys to prototypes</figcaption>
+          <figcaption class="myexperts__legend body4 text-light-40 text-center">From customer journeys to prototypes</figcaption>
         </figure>
       </div>
     </section>
@@ -172,7 +172,7 @@
               <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/stakeholders-moscow.png" alt="MoSCoW prioritisation">
             </div>
           </div>
-          <figcaption class="myexperts__legend">Workshops with the teams, and the gates every concept went through</figcaption>
+          <figcaption class="myexperts__legend body4 text-light-40 text-center">Workshops with the teams, and the gates every concept went through</figcaption>
         </figure>
       </div>
     </section>
@@ -204,7 +204,7 @@
           <h3 class="h4 text-light-70">Some of the deliverables</h3>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-x-6 gap-y-10">
             <div v-for="group in deliverables" :key="group.name" class="flow-xs">
-              <h4 class="body3 font-medium text-light-70">{{ group.name }}</h4>
+              <h4 class="body3 text-light-70">{{ group.name }}</h4>
               <ul class="flow-xs2">
                 <li
                   v-for="item in group.items"
@@ -341,6 +341,16 @@ export default {
     @apply flex justify-center items-end gap-4;
     @apply bg-gold-50 rounded overflow-hidden;
     @apply pt-6 md:pt-8 px-4;
+
+    // Like the Sayl hero: a 16:9 window in which the full pages scroll from top to bottom.
+    &--animated {
+      @apply aspect-video items-start;
+
+      img {
+        @apply shadow-l;
+        animation: media-image-slider 14s infinite forwards;
+      }
+    }
   }
 
   &__mobile {
@@ -354,28 +364,15 @@ export default {
   }
 
   &__legend {
-    @apply mt-3 text-sm text-light-50 text-center;
+    @apply mt-2;
   }
 
-  // Mobile: each figure's visuals become one swipeable row, the next one peeking.
-  // Desktop: the row returns to the Figma layout; the inner groups take their own grid.
+  // Visuals stack in one column on mobile; on desktop they return to the Figma layout.
   &__gallery {
-    @apply flex gap-4 overflow-x-auto snap-x snap-mandatory;
-    margin-left: calc(var(--col-1) * -1);
-    margin-right: calc(var(--col-1) * -1);
-    padding-left: var(--col-1);
-    padding-right: var(--col-1);
-    scroll-padding-left: var(--col-1);
-    scrollbar-width: none;
+    @apply flex gap-4;
 
-    &::-webkit-scrollbar { display: none; }
-
-    @screen md {
-      @apply overflow-visible;
-      margin-left: 0;
-      margin-right: 0;
-      padding-left: 0;
-      padding-right: 0;
+    @media (max-width: 767px) {
+      flex-direction: column;
     }
   }
 
@@ -386,21 +383,22 @@ export default {
     }
   }
 
-  // Mobile: every visual shares one height, so slides and phones line up in the row.
   &__item {
-    @apply shrink-0 snap-start;
-    height: 14rem;
-    width: auto;
-    max-width: none;
+    width: 100%;
+  }
+
+  // The two phone screens always sit side by side.
+  &__phones {
+    @apply flex justify-center gap-4;
 
     @screen md {
-      @apply shrink;
-      height: auto;
-      width: 100%;
+      @apply justify-around;
     }
   }
 
   &__item--phone {
+    width: 42%;
+
     @screen md {
       width: 13.3vw;
       max-width: 160px;
@@ -420,11 +418,6 @@ export default {
 
       & > * + * { @apply mt-6; }
     }
-  }
-
-  &__label {
-    @apply font-sans font-semibold uppercase text-gold-50;
-    @apply text-base md:text-xl;
   }
 
   &__goal-icon {
