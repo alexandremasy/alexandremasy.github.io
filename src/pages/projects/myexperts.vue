@@ -321,6 +321,12 @@ export default {
 
 <style lang="scss" scoped>
 .myexperts {
+  // On mobile the site's container is full-bleed; the case text keeps a one-column margin.
+  .container {
+    padding-left: var(--col-1);
+    padding-right: var(--col-1);
+  }
+
   // The intro sits on cream, which runs down to the middle of the hero band.
   & > .intro + .myexperts__showcase {
     margin-top: 0;
