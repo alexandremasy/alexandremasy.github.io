@@ -20,6 +20,11 @@
     @apply text-orange-50;
   }
   
+  &.-gold {
+    --link-color: #DED6C7;
+    @apply text-gold-50;
+  }
+
   &.-teal {
     --link-color: #D1F2EE;
     @apply text-teal-60;
