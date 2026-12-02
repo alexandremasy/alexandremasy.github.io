@@ -386,20 +386,21 @@ export default {
     }
   }
 
+  // Mobile: every visual shares one height, so slides and phones line up in the row.
   &__item {
     @apply shrink-0 snap-start;
-    width: 85%;
-    align-self: center;
+    height: 14rem;
+    width: auto;
+    max-width: none;
 
     @screen md {
       @apply shrink;
+      height: auto;
       width: 100%;
     }
   }
 
   &__item--phone {
-    width: 42%;
-
     @screen md {
       width: 13.3vw;
       max-width: 160px;
