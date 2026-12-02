@@ -40,6 +40,11 @@ export default {
           name: 'purple'
         },
         {
+          accent: '#B4924B',
+          degree: 40,
+          name: 'gold'
+        },
+        {
           accent: '#CB44A4',
           degree: 300,
           name: 'pink'
