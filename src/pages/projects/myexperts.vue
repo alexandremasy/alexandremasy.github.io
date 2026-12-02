@@ -379,8 +379,11 @@ export default {
     }
   }
 
-  &__group {
-    display: contents;
+  // Mobile only, so the md: grid/flex utilities on the groups take over on desktop.
+  @media (max-width: 767px) {
+    &__group {
+      display: contents;
+    }
   }
 
   &__item {
