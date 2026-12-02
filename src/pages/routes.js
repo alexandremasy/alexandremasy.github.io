@@ -5,6 +5,7 @@ import HomePage from './home.vue'
 import SaylPage from './projects/sayl.vue'
 import IDFPage from './projects/idf.vue'
 import CDMPage from './projects/cdm.vue'
+import MyExpertsPage from './projects/myexperts.vue'
 
 const routes = [
   // Home
@@ -45,6 +46,16 @@ const routes = [
     name: 'case-cdm',
     meta: {
       hue: 'blue'
+    }
+  },
+
+  // MyExperts
+  {
+    path: '/cases/myexperts',
+    component: MyExpertsPage,
+    name: 'case-myexperts',
+    meta: {
+      hue: 'gold'
     }
   },
 ]
