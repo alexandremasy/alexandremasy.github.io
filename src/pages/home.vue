@@ -64,7 +64,7 @@
             <div class="project__content flow">
               <div class="flow-xs2">
                 <div class="project__name">Sayl</div>
-                <div class="project__about">Product Owner - Product Design - Branding</div>
+                <div class="project__about">Product Designer & Product Owner</div>
               </div>
 
               <a href="#" class="link -teal">Serve Better. Serve More.</a>
