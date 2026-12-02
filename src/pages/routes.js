@@ -1,5 +1,6 @@
 import { createWebHistory, createRouter } from "vue-router";
 import Events from '../utils/events'
+import seo from '../seo.json'
 
 import HomePage from './home.vue'
 import SaylPage from './projects/sayl.vue'
