@@ -1,0 +1,49 @@
+{
+  "site": {
+    "url": "https://alexandremasy.com",
+    "name": "Alexandre Masy",
+    "twitter": "@alexandremasy"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "title": "Alexandre Masy · Product and ecosystem leader",
+      "description": "Product and ecosystem leader. Navigating complexity at the intersection of technology, design and business.",
+      "image": "/statics/images/channels/og-image.png",
+      "type": "website"
+    },
+    {
+      "path": "/cases/myexperts",
+      "file": "cases/myexperts.html",
+      "title": "MyExperts: From newsletter to platform · Alexandre Masy",
+      "description": "How I made the case for the hidden value of MyExperts, BNP Paribas Fortis’ content hub for priority, private and wealth clients.",
+      "image": "/statics/projects/myexperts/myexperts-og.png",
+      "type": "article"
+    },
+    {
+      "path": "/cases/sayl",
+      "file": "cases/sayl.html",
+      "title": "Sayl: Serve better. Serve more. · Alexandre Masy",
+      "description": "Sayl, a SaaS platform that let hospitality businesses sell online. 100+ restaurants across Europe, 10.000+ orders weekly.",
+      "image": "/statics/projects/sayl/sayl-og.png",
+      "type": "article"
+    },
+    {
+      "path": "/cases/idf",
+      "file": "cases/idf.html",
+      "title": "International Duty Free: Premium e-shop on the go · Alexandre Masy",
+      "description": "A premium e-shop for Lagardère Travel Retail Belgium: travellers buy ahead and collect at the airport or once back home.",
+      "image": "/statics/projects/idf/idf-og.png",
+      "type": "article"
+    },
+    {
+      "path": "/cases/cdm",
+      "file": "cases/cdm.html",
+      "title": "La Cité des Métiers: Get back to school · Alexandre Masy",
+      "description": "The digital home of La Cité des Métiers in Brussels, Actiris’ public career guidance service, online and on in-situ kiosks.",
+      "image": "/statics/projects/cdm/cdm-og.png",
+      "type": "article"
+    }
+  ]
+}
