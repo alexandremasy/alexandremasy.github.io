@@ -47,7 +47,7 @@
     <!-- Challenges -->
     <section>
       <div class="container flow-s">
-        <p class="h1">
+        <p class="h2 md:text-5xl">
           <span class="text-light-60">Only a fraction of eligible clients had joined the platform, and most of those read it as a newsletter.</span>
           <span class="block text-light-90">They came from the email, read one article and left.</span>
         </p>
@@ -55,15 +55,15 @@
         <div class="flow-xs">
           <h2 class="myexperts__label">The business wanted</h2>
           <ul class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12">
-            <li class="flow-xs">
+            <li class="myexperts__goal">
               <div class="myexperts__goal-icon"><icon glyph="users" /></div>
               <p class="body1 text-light-80">More clients using the platform, and coming back to it.</p>
             </li>
-            <li class="flow-xs">
+            <li class="myexperts__goal">
               <div class="myexperts__goal-icon"><icon glyph="chart-bar" /></div>
               <p class="body1 text-light-80">Clients confident in their investment choices.</p>
             </li>
-            <li class="flow-xs">
+            <li class="myexperts__goal">
               <div class="myexperts__goal-icon"><icon glyph="calendar" /></div>
               <p class="body1 text-light-80">Advisors with more time to sell, thanks to better-informed clients.</p>
             </li>
@@ -121,17 +121,19 @@
         </div>
 
         <figure class="flow-xs">
-          <img class="myexperts__img w-full" src="/statics/projects/myexperts/tangible-journey.png" alt="Customer journey map">
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <img class="myexperts__img" src="/statics/projects/myexperts/tangible-1.png" alt="Concept work">
-            <img class="myexperts__img" src="/statics/projects/myexperts/tangible-2.png" alt="Concept work">
-            <img class="myexperts__img" src="/statics/projects/myexperts/tangible-3.png" alt="Concept work">
-          </div>
-          <div class="flex flex-col md:flex-row md:justify-between gap-4">
-            <img class="myexperts__img md:w-[66%]" src="/statics/projects/myexperts/tangible-production.png" alt="Production journey">
-            <div class="flex justify-around gap-4 md:w-[30%]">
-              <img class="myexperts__img w-[45%] md:w-[13.3vw] md:max-w-[160px]" src="/statics/projects/myexperts/tangible-mobile-1.png" alt="Mobile prototype">
-              <img class="myexperts__img w-[45%] md:w-[13.3vw] md:max-w-[160px]" src="/statics/projects/myexperts/tangible-mobile-2.png" alt="Mobile prototype">
+          <div class="myexperts__gallery md:flex-col">
+            <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/tangible-journey.png" alt="Customer journey map">
+            <div class="myexperts__group md:grid md:grid-cols-3 md:gap-4">
+              <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/tangible-1.png" alt="Concept work">
+              <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/tangible-2.png" alt="Concept work">
+              <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/tangible-3.png" alt="Concept work">
+            </div>
+            <div class="myexperts__group md:flex md:flex-row md:justify-between md:gap-4">
+              <img class="myexperts__img myexperts__item myexperts__item--production" src="/statics/projects/myexperts/tangible-production.png" alt="Production journey">
+              <div class="myexperts__group md:flex md:justify-around md:gap-4 md:w-[30%]">
+                <img class="myexperts__img myexperts__item myexperts__item--phone" src="/statics/projects/myexperts/tangible-mobile-1.png" alt="Mobile prototype">
+                <img class="myexperts__img myexperts__item myexperts__item--phone" src="/statics/projects/myexperts/tangible-mobile-2.png" alt="Mobile prototype">
+              </div>
             </div>
           </div>
           <figcaption class="myexperts__legend">From customer journeys to prototypes</figcaption>
@@ -159,14 +161,16 @@
         </div>
 
         <figure class="flow-xs">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <img class="myexperts__img" src="/statics/projects/myexperts/stakeholders-workshop.png" alt="Workshop board">
-            <img class="myexperts__img" src="/statics/projects/myexperts/stakeholders-map.png" alt="Stakeholder map">
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <img class="myexperts__img" src="/statics/projects/myexperts/stakeholders-timeline.png" alt="Project timeline">
-            <img class="myexperts__img" src="/statics/projects/myexperts/stakeholders-tests.png" alt="Client tests">
-            <img class="myexperts__img" src="/statics/projects/myexperts/stakeholders-moscow.png" alt="MoSCoW prioritisation">
+          <div class="myexperts__gallery md:flex-col">
+            <div class="myexperts__group md:grid md:grid-cols-2 md:gap-4">
+              <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/stakeholders-workshop.png" alt="Workshop board">
+              <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/stakeholders-map.png" alt="Stakeholder map">
+            </div>
+            <div class="myexperts__group md:grid md:grid-cols-3 md:gap-4">
+              <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/stakeholders-timeline.png" alt="Project timeline">
+              <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/stakeholders-tests.png" alt="Client tests">
+              <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/stakeholders-moscow.png" alt="MoSCoW prioritisation">
+            </div>
           </div>
           <figcaption class="myexperts__legend">Workshops with the teams, and the gates every concept went through</figcaption>
         </figure>
@@ -350,7 +354,68 @@ export default {
   }
 
   &__legend {
-    @apply mt-3 text-sm text-light-50;
+    @apply mt-3 text-sm text-light-50 text-center;
+  }
+
+  // Mobile: each figure's visuals become one swipeable row, the next one peeking.
+  // Desktop: the row returns to the Figma layout; the inner groups take their own grid.
+  &__gallery {
+    @apply flex gap-4 overflow-x-auto snap-x snap-mandatory;
+    margin-left: calc(var(--col-1) * -1);
+    margin-right: calc(var(--col-1) * -1);
+    padding-left: var(--col-1);
+    padding-right: var(--col-1);
+    scroll-padding-left: var(--col-1);
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar { display: none; }
+
+    @screen md {
+      @apply overflow-visible;
+      margin-left: 0;
+      margin-right: 0;
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  &__group {
+    display: contents;
+  }
+
+  &__item {
+    @apply shrink-0 snap-start;
+    width: 85%;
+    align-self: center;
+
+    @screen md {
+      @apply shrink;
+      width: 100%;
+    }
+  }
+
+  &__item--phone {
+    width: 42%;
+
+    @screen md {
+      width: 13.3vw;
+      max-width: 160px;
+    }
+  }
+
+  @screen md {
+    &__item--audit { width: 63.6%; }
+    &__item--production { width: 66%; }
+  }
+
+  &__goal {
+    @apply flex items-center gap-4;
+
+    @screen md {
+      @apply block;
+
+      & > * + * { @apply mt-6; }
+    }
   }
 
   &__label {
