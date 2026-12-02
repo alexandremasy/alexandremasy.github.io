@@ -94,11 +94,11 @@
         </div>
 
         <figure class="flow-xs">
-          <div class="flex flex-col md:flex-row justify-center gap-4">
-            <img class="myexperts__img md:w-[63.6%]" src="/statics/projects/myexperts/case-audit.png" alt="Platform audit: what clients did">
-            <div class="flex flex-col gap-4 md:w-[25%]">
-              <img class="myexperts__img" src="/statics/projects/myexperts/case-missed.png" alt="Who was missing">
-              <img class="myexperts__img px-[3.7%]" src="/statics/projects/myexperts/case-ageing.png" alt="An ageing audience">
+          <div class="myexperts__gallery md:flex-row md:justify-center">
+            <img class="myexperts__img myexperts__item myexperts__item--audit" src="/statics/projects/myexperts/case-audit.png" alt="Platform audit: what clients did">
+            <div class="myexperts__group md:flex md:flex-col md:gap-4 md:w-[25%]">
+              <img class="myexperts__img myexperts__item" src="/statics/projects/myexperts/case-missed.png" alt="Who was missing">
+              <img class="myexperts__img myexperts__item md:px-[3.7%]" src="/statics/projects/myexperts/case-ageing.png" alt="An ageing audience">
             </div>
           </div>
           <figcaption class="myexperts__legend">What clients did, who was missing, an ageing audience</figcaption>
