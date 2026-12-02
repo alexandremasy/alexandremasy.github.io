@@ -74,5 +74,15 @@ router.beforeEach(() => {
   Events.$emit('cursor.leave')
 })
 
+// Keep the tab title and description right when navigating inside the app.
+router.afterEach((to) => {
+  const page = seo.pages.find(p => p.path === to.path) || seo.pages[0]
+  document.title = page.title
+  const description = document.querySelector('meta[name="description"]')
+  if (description) {
+    description.setAttribute('content', page.description)
+  }
+})
+
 
 export default router
