@@ -21,7 +21,7 @@
       <div class="pl-col-1 pr-col-1 flow-s py-10 md:py-16 md:rounded bg-light-00">
         <header class="work__header">
           <h2 class="h2 flow-xs2">
-            <div class="text-light-50">Craftsman for over 15 years</div>
+            <div class="text-light-50">Craftsman for over 20 years</div>
             <div class="text-light-70" >Crafted over the past few years</div>
           </h2>
         </header>
