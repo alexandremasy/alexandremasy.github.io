@@ -434,7 +434,6 @@ export default {
 
   &__img {
     @apply rounded-lg;
-    @apply h-auto;
   }
 }
 </style>
