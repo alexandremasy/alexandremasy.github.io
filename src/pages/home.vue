@@ -6,8 +6,7 @@
       <div class="flow md-pr-col-3">
         <div class="intro__greetings inline-block px-4 py-2 rounded bg-light-00 body2 text-light-50">🖖 Hey There</div>
         <div>
-          <h1 class="h1 text-light-90">Experience Strategy
-  & Human+AI Design Leader.</h1>
+          <h1 class="h1 text-light-90">Product and ecosystem leader.</h1>
           <p class="text-light-50 body2">Navigating complexity at the intersection of CX, org design & AI.</p>
         </div>
         <div class="intro__about body1 text-light-60 flow-xs">
