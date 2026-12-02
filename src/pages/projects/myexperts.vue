@@ -1,7 +1,7 @@
 <template>
   <div class="flow myexperts">
     <!-- Intro -->
-    <section class="intro bg-ground-10 pt-10 md:pt-16">
+    <section class="intro bg-ground-10">
       <div class="container flow-s">
         <h1 class="h1 text-light-90">
           <div class="text-gold-50">MyExperts</div>
