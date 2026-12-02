@@ -16,3 +16,5 @@ Allow: /
 
 User-agent: Googlebot
 Allow: /
+
+Sitemap: https://alexandremasy.com/sitemap.xml
