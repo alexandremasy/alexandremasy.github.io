@@ -10,7 +10,7 @@
           <p class="text-light-50 body2">Navigating complexity at the intersection of technology, design and business.</p>
         </div>
         <div class="intro__about body1 text-light-60 flow-xs">
-          <p>I’m a creative who mixes strategy 🧭 and technology 💻 to create <span class="text-red-50">b</span><span class="text-orange-50">e</span><span class="text-yellow-50">a</span><span class="text-green-50">u</span><span class="text-blue-50">t</span><span class="text-teal-50">i</span><span class="text-purple-50">f</span><span class="text-pink-50">u</span><span class="text-red-50">l</span><span class="text-orange-50">™</span> experiences. I lead experience strategy in high-complexity environments — at the intersection of Human + AI — turning ambiguous business challenges into coherent journeys, operating models, and decisions at scale. From service orchestration to design leadership, I bridge strategy and craft.</p>
+          <p>I’m Alexandre, a creative product strategist with 20+ years across technology, design and business. I shape products, services and the ecosystems around them in complex, multi-stakeholder environments, turning ambiguous challenges and market shifts into product visions, operating models and roadmaps that organisations can deliver. From Human + AI transformation to hands-on product ownership, I connect strategy with execution.</p>
           <p>My current mission is with <span class="text-green-50">🏦 BNP Paribas Fortis as Business Designer.</span></p>
         </div>
       </div>
