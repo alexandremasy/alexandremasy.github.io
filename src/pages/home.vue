@@ -87,7 +87,7 @@
             <div class="project__content flow">
               <div class="flow-xs2">
                 <div class="project__name">International Duty Free</div>
-                <div class="project__about">Experience Design - Multi-stakeholder</div>
+                <div class="project__about">Product Designer & Product Owner</div>
               </div>
 
               <a href="#" class="link -orange">Premium e-shop on the go.</a>
