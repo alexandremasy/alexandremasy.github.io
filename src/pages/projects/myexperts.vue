@@ -2,7 +2,7 @@
   <div class="flow myexperts">
     <!-- Intro -->
     <section class="intro bg-ground-10">
-      <div class="container flow-s">
+      <div class="container-col-2 flow-s">
         <h1 class="h1 text-light-90">
           <div class="text-gold-50">MyExperts</div>
           <div>From newsletter to platform.</div>
@@ -46,7 +46,7 @@
 
     <!-- Challenges -->
     <section>
-      <div class="container flow-s">
+      <div class="container-col-2 flow-s">
         <p class="h1">
           <span class="text-light-60">Only a fraction of eligible clients had joined the platform, and most of those read it as a newsletter.</span>
           <span class="block text-light-90 mt-3 md:mt-4">They came from the email, read one article and left.</span>
@@ -81,7 +81,7 @@
 
     <!-- Making the case -->
     <section>
-      <div class="container flow-s">
+      <div class="container-col-2 flow-s">
         <h2 class="h1 text-light-90 flow-xs2">
           <div class="text-light-50">Making the case</div>
           <div>A stalling platform, a hidden value.</div>
@@ -108,7 +108,7 @@
 
     <!-- Making ideas tangible -->
     <section class="bg-ground-10 py-12 md:py-24">
-      <div class="container flow-s">
+      <div class="container-col-2 flow-s">
         <h2 class="h1 text-light-90 flow-xs2">
           <div class="text-light-50">Making ideas tangible</div>
           <div>Concepts people could see, test and decide on.</div>
@@ -148,7 +148,7 @@
 
     <!-- Bringing stakeholders along -->
     <section>
-      <div class="container flow-s">
+      <div class="container-col-2 flow-s">
         <h2 class="h1 text-light-90 flow-xs2">
           <div class="text-light-50">Bringing stakeholders along</div>
           <div>Built with the people who would carry it, through the same gates.</div>
@@ -189,7 +189,7 @@
 
     <!-- Impact -->
     <section class="bg-ground-10 py-12 md:py-24">
-      <div class="container flow-s">
+      <div class="container-col-2 flow-s">
         <h2 class="h1 text-light-90 flow-xs2">
           <div class="text-light-50">Impact</div>
           <div>Into the client conversation.</div>
