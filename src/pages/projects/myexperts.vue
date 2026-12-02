@@ -421,8 +421,12 @@ export default {
   }
 
   &__goal-icon {
-    @apply flex items-center justify-center;
-    @apply w-10 h-10 rounded-full bg-gold-50 text-white text-2xl leading-none;
+    @apply flex shrink-0 items-center justify-center;
+    @apply w-8 h-8 rounded-full bg-gold-50 text-white text-lg leading-none;
+
+    @screen md {
+      @apply w-10 h-10 text-2xl;
+    }
   }
 
   &__img {
