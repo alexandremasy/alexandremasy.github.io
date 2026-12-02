@@ -17,6 +17,19 @@ He works as a Business Designer at BNP Paribas Fortis until December 2026.
 
 ## Selected Work
 
+### MyExperts, BNP Paribas Fortis (2022 to 2023)
+Role: Concept Designer, Service Designer
+Context: External consultant (Movify) at BNP Paribas Fortis, CCE-I Concept & UX
+Case: https://alexandremasy.com/cases/myexperts
+
+MyExperts is BNP Paribas Fortis' exclusive content hub for priority, private and wealth clients: economy, investment and wealth planning, explained by internal and external experts. The platform had been stalling for a few years when Alexandre was asked to rethink it. He made the case for its hidden value: a platform where clients learn from these experts, and advisors bring it into the client conversation.
+
+Key achievements:
+- Platform audit and client research: 89% of visits came from email, most readers left after one article, and the active audience was ageing
+- Shaped each concept in workshops with the teams who would carry it, through the same gates: client tests, feasibility, decision committee, budgeting
+- The platform rework shipped in steps; MyExperts reached 15 to 40% of its audience depending on the segment
+- Advisors now use MyExperts during client contacts, as documentation and a basis for discussion
+
 ### Sayl — Hospitality Digitalisation Platform (2018–2021)
 Role: Product Owner, Product Design, Brand Design
 Duration: 42 months (June 2018 – November 2021)
@@ -27,7 +40,7 @@ Sayl is a best-in-class omnichannel platform that helps hospitality businesses d
 Key achievements:
 - Designed 50+ user flows, 20 fully tested prototypes, 200+ views across 5 languages
 - Built a design system with 100+ components and 500+ icons
-- Platform powers 100+ restaurants across Europe and processes 10,000+ orders weekly
+- Platform powers 100+ restaurants across Europe and processes 10.000+ orders weekly
 - Designed and implemented the full Sayl brand identity (logo, brand guide, design system)
 
 ### International Duty Free — Lagardère Travel Retail Belgium (2019)
