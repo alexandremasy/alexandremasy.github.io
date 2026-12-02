@@ -11,7 +11,7 @@
         </div>
         <div class="intro__about body1 text-light-60 flow-xs">
           <p>I’m Alexandre, a creative product strategist with 20+ years across technology, design and business. I shape products, services and the ecosystems around them in complex, multi-stakeholder environments, turning ambiguous challenges and market shifts into product visions, operating models and roadmaps that organisations can deliver. From Human + AI transformation to hands-on product ownership, I connect strategy with execution.</p>
-          <p>My current mission is with <span class="text-green-50">🏦 BNP Paribas Fortis as Business Designer.</span></p>
+          <p>I work as a <span class="text-green-50">Business Designer at BNP Paribas Fortis</span> until December 2026.</p>
         </div>
       </div>
     </header>
