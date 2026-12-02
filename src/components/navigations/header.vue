@@ -27,11 +27,34 @@ export default {
 
   data(){
     return {
-      size: 'm'
+      size: 'm',
+      atTop: true
     }
   },
 
+  computed: {
+    // A page whose first section sits on a colour (route meta `ground`)
+    // carries that colour into the header while the page is at the top.
+    groundStyle(){
+      let ground = this.$route.meta && this.$route.meta.ground
+      return ground && this.atTop ? { background: ground } : null
+    }
+  },
+
+  mounted(){
+    this.onScroll()
+    window.addEventListener('scroll', this.onScroll, { passive: true })
+  },
+
+  beforeUnmount(){
+    window.removeEventListener('scroll', this.onScroll)
+  },
+
   methods: {
+    onScroll(){
+      this.atTop = window.scrollY <= 0
+    },
+
     onMouseOver(event){
       Events.$emit('cursor.enter', event.target)
     },
