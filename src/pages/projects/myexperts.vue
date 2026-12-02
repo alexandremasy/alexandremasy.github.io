@@ -49,7 +49,7 @@
       <div class="container flow-s">
         <p class="h1">
           <span class="text-light-60">Only a fraction of eligible clients had joined the platform, and most of those read it as a newsletter.</span>
-          <span class="block text-light-90">They came from the email, read one article and left.</span>
+          <span class="block text-light-90 mt-3 md:mt-4">They came from the email, read one article and left.</span>
         </p>
 
         <div class="flow-xs">
