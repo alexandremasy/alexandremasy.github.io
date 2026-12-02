@@ -29,6 +29,28 @@
 
         <div class="work__projects flow-xs">
 
+          <!-- Project :: MyExperts -->
+          <router-link
+            class="work__project project"
+            :to="{ name: 'case-myexperts' }"
+            @mouseenter="onMouseOver($event, 'gold')"
+            @mouseleave="onMouseOut">
+            <figure class="project__figure">
+              <img class="project__cover" src="/statics/projects/myexperts/myexperts-cover.png" alt="MyExperts Cover">
+            </figure>
+
+            <div class="project__content flow">
+              <div class="flow-xs2">
+                <div class="project__name">MyExperts - BNP Paribas Fortis</div>
+                <div class="project__about">Concept Design - Service Design</div>
+              </div>
+
+              <a href="#" class="link -gold">From newsletter to platform.</a>
+            </div>
+          </router-link>
+
+          <div class="separator"></div>
+
           <!-- Project :: Sayl -->
           <router-link 
             class="work__project project"
