@@ -33,6 +33,8 @@ const block = (page) => {
     `<title>${t}</title>`,
     `<meta name="description" content="${d}">`,
     `<link rel="canonical" href="${url}">`,
+    // An on-demand page (seo.json `hidden`) asks search engines not to index it.
+    ...(page.hidden ? [`<meta name="robots" content="noindex, nofollow">`] : []),
     `<meta property="og:type" content="${page.type}">`,
     `<meta property="og:site_name" content="${esc(seo.site.name)}">`,
     `<meta property="og:title" content="${t}">`,
@@ -70,7 +72,7 @@ writeFileSync(join(dist, '404.html'), render(seo.pages[0]))
 const today = new Date().toISOString().slice(0, 10)
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${seo.pages.map((p) => `  <url><loc>${seo.site.url}${p.path}</loc><lastmod>${today}</lastmod></url>`).join('\n')}
+${seo.pages.filter((p) => !p.hidden).map((p) => `  <url><loc>${seo.site.url}${p.path}</loc><lastmod>${today}</lastmod></url>`).join('\n')}
 </urlset>
 `
 writeFileSync(join(dist, 'sitemap.xml'), sitemap)
