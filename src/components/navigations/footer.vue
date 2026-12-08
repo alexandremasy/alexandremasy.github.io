@@ -9,7 +9,8 @@
         
         <a 
           href="mailto:hello@alexandremasy.com" 
-          class="inline-block body3 text-orange-50 bg-light-00 px-2 md:px-4 py-2 rounded" 
+          class="inline-block body3 text-orange-50 bg-light-00 px-2 md:px-4 py-2 rounded"
+          :style="contactStyle"
           target="_blank">hello@alexandremasy.com</a>
 
         <div class="social flex gap-4 mt-4 md:mt-0">
