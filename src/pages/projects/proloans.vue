@@ -196,6 +196,7 @@
     <!-- Marquee: the production -->
     <marquee-text
       :repeat="5"
+      :duration="34"
       class="h1 text-forest-50 py-4">50+ participants &nbsp;·&nbsp; Client interviews &nbsp;·&nbsp; Personae &nbsp;·&nbsp; OKRs and KPIs &nbsp;·&nbsp; Future journeys &nbsp;·&nbsp; Mockups &nbsp;·&nbsp; Servicing model &nbsp;·&nbsp; Automation framework &nbsp;·&nbsp; Signal and routing model &nbsp;·&nbsp; Capability map &nbsp;·&nbsp; Future products and services &nbsp;·&nbsp; Guiding principles &nbsp;·&nbsp;</marquee-text>
 
     <!-- Showcase: the end-to-end servicing model, bleeding off the right edge -->
