@@ -364,7 +364,8 @@ export default {
 
   // The hero and the model band run edge to edge, right under the section before them.
   & > .intro + .proloans__wall,
-  & > .proloans__model {
+  & > .proloans__model,
+  & > .proloans__model + section {
     margin-top: 0;
   }
 
