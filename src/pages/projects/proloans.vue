@@ -88,6 +88,7 @@
     <!-- Marquee: the pain points -->
     <marquee-text
       :repeat="5"
+      :duration="22"
       class="h1 text-forest-50 py-4">Overlapping tools &nbsp;·&nbsp; Unclear rules &nbsp;·&nbsp; Data typed twice &nbsp;·&nbsp; Manual bottlenecks &nbsp;·&nbsp; No view on progress &nbsp;·&nbsp; Complex requests offline &nbsp;·&nbsp; Tools not ready for AI &nbsp;·&nbsp;</marquee-text>
 
     <!-- Making the case -->
