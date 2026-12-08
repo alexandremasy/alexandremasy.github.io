@@ -60,6 +60,19 @@ const routes = [
       ground: '#FBF9F5'
     }
   },
+
+  // Pro Loans Ecosystem: shared on demand only. The path is random, never
+  // linked from the site, and kept out of the sitemap, robots.txt and llms.txt.
+  {
+    path: '/cases/c7a97456c8',
+    component: () => import('./projects/proloans.vue'),
+    name: 'case-proloans',
+    meta: {
+      hue: 'forest',
+      ground: '#EFF5F2',
+      contact: '#006E4A'
+    }
+  },
 ]
 
 const router = createRouter({
