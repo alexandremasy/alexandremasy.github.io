@@ -152,6 +152,11 @@ module.exports = {
       cdm: {
         '50': '#2D3B87',
         '60': '#0A00BE',
+      },
+      forest: {
+        '10': '#EFF5F2',
+        '50': '#006E4A',
+        '90': '#00412C',
       }
     },
     boxShadow:
