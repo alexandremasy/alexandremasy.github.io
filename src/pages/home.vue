@@ -28,6 +28,24 @@
 
         <div class="work__projects flow-xs">
 
+          <!-- Project :: Pro Loans Ecosystem (no link: the case is shared on demand) -->
+          <article class="work__project project">
+            <figure class="project__figure">
+              <img class="project__cover" src="/statics/projects/proloans/proloans-cover.png" alt="Pro Loans Ecosystem Cover">
+            </figure>
+
+            <div class="project__content flow">
+              <div class="flow-xs2">
+                <div class="project__name">Pro Loans Ecosystem - BNP Paribas Fortis</div>
+                <div class="project__about">Business Design - Service Design</div>
+              </div>
+
+              <span class="body2 text-forest-50">One credit, many hands.</span>
+            </div>
+          </article>
+
+          <div class="separator"></div>
+
           <!-- Project :: MyExperts -->
           <router-link
             class="work__project project"
