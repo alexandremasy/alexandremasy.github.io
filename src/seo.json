@@ -22,6 +22,15 @@
       "type": "article"
     },
     {
+      "path": "/cases/c7a97456c8",
+      "file": "cases/c7a97456c8.html",
+      "title": "Pro Loans Ecosystem · Alexandre Masy",
+      "description": "How I built the case for transforming professional credit at BNP Paribas Fortis, then led the ideation that gave it one target picture.",
+      "image": "/statics/projects/proloans/proloans-og.png",
+      "type": "article",
+      "hidden": true
+    },
+    {
       "path": "/cases/sayl",
       "file": "cases/sayl.html",
       "title": "Sayl: Serve better. Serve more. · Alexandre Masy",
