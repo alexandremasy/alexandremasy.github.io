@@ -463,8 +463,9 @@ export default {
 
   // Mobile only, so the grids above take over on desktop.
   @media (max-width: 767px) {
+    // A split that is itself the gallery keeps its column and gap.
     &__group,
-    &__split,
+    &__split:not(&__gallery),
     &__stack {
       display: contents;
     }
