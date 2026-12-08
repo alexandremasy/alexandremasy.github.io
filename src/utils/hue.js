@@ -45,6 +45,11 @@ export default {
           name: 'gold'
         },
         {
+          accent: '#006E4A',
+          degree: 160,
+          name: 'forest'
+        },
+        {
           accent: '#CB44A4',
           degree: 300,
           name: 'pink'
