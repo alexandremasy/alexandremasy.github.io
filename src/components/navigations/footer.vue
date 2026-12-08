@@ -78,6 +78,12 @@ export default {
   computed: {
     currentYear() {
       return new Date().getFullYear()
+    },
+
+    // A case can give the contact link its own colour (route meta `contact`).
+    contactStyle(){
+      let contact = this.$route.meta && this.$route.meta.contact
+      return contact ? { color: contact } : null
     }
   },
 
