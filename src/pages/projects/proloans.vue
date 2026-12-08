@@ -477,17 +477,15 @@ export default {
     @screen md {
       position: relative;
       aspect-ratio: 1199 / 487;
-    }
-  }
 
-  @screen md {
-    &__cascade-card {
-      position: absolute;
-      width: 47.79%;
+      & > img {
+        position: absolute;
+        width: 47.79%;
 
-      &:nth-child(1) { left: 0; top: 0; }
-      &:nth-child(2) { left: 26.11%; top: 11.5%; }
-      &:nth-child(3) { left: 52.21%; top: 23%; }
+        &:nth-child(1) { left: 0; top: 0; }
+        &:nth-child(2) { left: 26.11%; top: 11.5%; }
+        &:nth-child(3) { left: 52.21%; top: 23%; }
+      }
     }
   }
 
