@@ -29,9 +29,15 @@
         <div class="work__projects flow-xs">
 
           <!-- Project :: Pro Loans Ecosystem (no link: the case is shared on demand) -->
-          <article class="work__project project">
-            <figure class="project__figure">
+          <article
+            class="work__project project cursor-pointer"
+            tabindex="0"
+            @click="proloansRevealed = !proloansRevealed"
+            @keydown.enter="proloansRevealed = !proloansRevealed"
+            @mouseleave="proloansRevealed = false">
+            <figure class="project__figure relative rounded">
               <img class="project__cover" src="/statics/projects/proloans/proloans-cover.png" alt="Pro Loans Ecosystem Cover">
+              <on-request :revealed="proloansRevealed" />
             </figure>
 
             <div class="project__content flow">
