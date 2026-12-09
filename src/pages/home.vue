@@ -147,9 +147,20 @@
 
 <script>
 import Events from '../utils/events'
+import OnRequest from '../components/badges/on-request.vue'
 
 export default {
   name: 'HomeView',
+
+  components: {
+    OnRequest
+  },
+
+  data(){
+    return {
+      proloansRevealed: false
+    }
+  },
 
   methods: {
     onMouseOver(event, hue){
