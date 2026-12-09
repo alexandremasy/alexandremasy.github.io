@@ -53,6 +53,7 @@
 <script>
 import BrandingLogo from '../brandings/logo.vue'
 import Events from '../../utils/events'
+import track from '../../utils/track'
 
 export default {
   components: {
@@ -66,6 +67,10 @@ export default {
   },
 
   methods: {
+    onContact(){
+      track('contact_email', { location: 'footer', page_path: this.$route.path })
+    },
+
     onMouseOver(event){
       Events.$emit('cursor.enter', event.currentTarget)
     },
