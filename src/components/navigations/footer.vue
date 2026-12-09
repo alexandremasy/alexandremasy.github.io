@@ -10,6 +10,7 @@
             href="mailto:hello@alexandremasy.com"
             class="nav-footer__mail"
             target="_blank"
+            @click="onContact"
             @mouseenter="onMouseOver"
             @mouseleave="onMouseOut">
             hello@alexandremasy.com
