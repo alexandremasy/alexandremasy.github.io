@@ -78,14 +78,35 @@ export default {
 
 <style lang="scss" scoped>
 .nav-footer {
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    @screen md { gap: 12px; }
+  }
+
   &__mail {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px 12px 20px;
+    border-radius: 9999px;
+    background: theme('colors.light.90');
+    color: theme('colors.light.00');
+    font-family: theme('fontFamily.sans');
     font-size: .875rem;
+    font-weight: 500;
+    line-height: 1.5;
     white-space: nowrap;
     transition: background-color .3s;
 
     &:hover { background-color: theme('colors.light.70'); }
 
-    @screen md { font-size: 1rem; }
+    @screen md {
+      padding: 12px 20px 12px 24px;
+      font-size: 1rem;
+    }
   }
 
   &__social {
