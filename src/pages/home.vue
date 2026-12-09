@@ -26,7 +26,7 @@
           </h2>
         </header>
 
-        <div class="work__projects flow-xs">
+        <div class="work__projects flow-xs" @click="onCaseClick">
 
           <!-- Project :: Pro Loans Ecosystem (no link: the case is shared on demand) -->
           <article
