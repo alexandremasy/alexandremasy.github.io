@@ -25,6 +25,11 @@
     @apply text-gold-50;
   }
 
+  &.-forest {
+    --link-color: #A8D3C0;
+    @apply text-forest-50;
+  }
+
   &.-teal {
     --link-color: #D1F2EE;
     @apply text-teal-60;
