@@ -5,10 +5,10 @@
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
         <h2 class="h1 text-light-90">Wanna talk?</h2>
 
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-2 md:gap-3">
           <a
             href="mailto:hello@alexandremasy.com"
-            class="nav-footer__mail inline-flex items-center gap-2 rounded-full bg-light-90 text-light-00 font-medium pl-6 pr-5 py-3"
+            class="nav-footer__mail inline-flex items-center gap-2 rounded-full bg-light-90 text-light-00 font-medium pl-5 pr-4 md:pl-6 md:pr-5 py-3"
             target="_blank"
             @mouseenter="onMouseOver"
             @mouseleave="onMouseOut">
