@@ -34,7 +34,8 @@
             tabindex="0"
             @click="proloansRevealed = !proloansRevealed"
             @keydown.enter="proloansRevealed = !proloansRevealed"
-            @mouseleave="proloansRevealed = false">
+            @mouseenter="onMouseOver($event, 'forest')"
+            @mouseleave="proloansRevealed = false; onMouseOut()">
             <figure class="project__figure relative rounded">
               <img class="project__cover" src="/statics/projects/proloans/proloans-cover.png" alt="Pro Loans Ecosystem Cover">
               <on-request :revealed="proloansRevealed" />
