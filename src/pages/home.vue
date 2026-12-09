@@ -47,7 +47,7 @@
                 <div class="project__about">Business Design - Service Design</div>
               </div>
 
-              <span class="body2 text-forest-50">One credit, many hands.</span>
+              <span class="link -forest">One credit, many hands.</span>
             </div>
           </article>
 
