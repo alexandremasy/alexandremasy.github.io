@@ -38,7 +38,7 @@
             @mouseleave="proloansRevealed = false; onMouseOut()">
             <figure class="project__figure relative rounded">
               <img class="project__cover" src="/statics/projects/proloans/proloans-cover.png" alt="Pro Loans Ecosystem Cover">
-              <on-request :revealed="proloansRevealed" />
+              <on-request name="Pro Loans Ecosystem" :revealed="proloansRevealed" />
             </figure>
 
             <div class="project__content flow">
