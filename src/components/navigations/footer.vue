@@ -79,18 +79,27 @@ export default {
 <style lang="scss" scoped>
 .nav-footer {
   &__mail {
-    font-size: 1rem;
+    font-size: .875rem;
+    white-space: nowrap;
     transition: background-color .3s;
 
     &:hover { background-color: theme('colors.light.70'); }
+
+    @screen md { font-size: 1rem; }
   }
 
   &__social {
     display: inline-flex;
+    flex-shrink: 0;
     align-items: center;
     justify-content: center;
-    width: 50px;
-    height: 50px;
+    width: 44px;
+    height: 44px;
+
+    @screen md {
+      width: 50px;
+      height: 50px;
+    }
     border-radius: 9999px;
     border: 1px solid theme('colors.light.20');
     color: theme('colors.light.70');
