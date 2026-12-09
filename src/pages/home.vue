@@ -150,6 +150,7 @@
 <script>
 import Events from '../utils/events'
 import OnRequest from '../components/badges/on-request.vue'
+import track from '../utils/track'
 
 export default {
   name: 'HomeView',
@@ -165,6 +166,17 @@ export default {
   },
 
   methods: {
+    // One listener for every case card: which case people open from the home page.
+    onCaseClick(event){
+      let link = event.target.closest('a.work__project')
+      if (!link) return
+      let name = link.querySelector('.project__name')
+      track('select_case', {
+        case_name: name ? name.textContent.trim() : link.getAttribute('href'),
+        link_url: link.getAttribute('href')
+      })
+    },
+
     onMouseOver(event, hue){
       Events.$emit('cursor.enter', event.target, hue)
     },
