@@ -11,7 +11,7 @@
         :href="mailto"
         class="on-request__cta"
         :tabindex="revealed ? 0 : -1"
-        @click.stop>
+        @click.stop="onRequest">
         <svg class="on-request__lock" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="2"/>
           <path class="on-request__shackle" d="M8 11V7a4 4 0 0 1 8 0v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
@@ -23,8 +23,30 @@
 </template>
 
 <script>
+import track from '../../utils/track'
+
 export default {
   name: 'OnRequest',
+
+  data(){
+    return { seen: false }
+  },
+
+  watch: {
+    // Interest signal: someone opened the veil (counted once per page view).
+    revealed(value){
+      if (value && !this.seen) {
+        this.seen = true
+        track('view_on_request', { case_name: this.name })
+      }
+    }
+  },
+
+  methods: {
+    onRequest(){
+      track('request_access', { case_name: this.name })
+    }
+  },
 
   props: {
     // The case name, used in the subject of the request email.
