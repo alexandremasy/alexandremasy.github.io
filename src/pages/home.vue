@@ -30,12 +30,13 @@
 
           <!-- Project :: Pro Loans Ecosystem (no link: the case is shared on demand) -->
           <article
-            class="work__project project cursor-pointer"
+            class="work__project project"
             tabindex="0"
-            @click="proloansRevealed = !proloansRevealed"
-            @keydown.enter="proloansRevealed = !proloansRevealed"
-            @mouseenter="onMouseOver($event, 'forest')"
-            @mouseleave="proloansRevealed = false; onMouseOut()">
+            @mouseenter="proloansRevealed = true; onMouseOver($event, 'forest')"
+            @mouseleave="proloansRevealed = false; onMouseOut()"
+            @focusin="proloansRevealed = true"
+            @focusout="proloansRevealed = false"
+            @click="proloansRevealed = true">
             <figure class="project__figure relative rounded">
               <img class="project__cover" src="/statics/projects/proloans/proloans-cover.png" alt="Pro Loans Ecosystem Cover">
               <on-request name="Pro Loans Ecosystem" :revealed="proloansRevealed" />
