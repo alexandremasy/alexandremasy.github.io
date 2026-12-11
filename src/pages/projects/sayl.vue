@@ -74,7 +74,8 @@
       class="h1 text-teal-60 flow">100+ restaurants across Europe &nbsp;·&nbsp; 10.000+ orders a week &nbsp;·&nbsp;</marquee-text>
   
     <!-- Resto -->
-    <section class="bg-ground-10 py-12">
+    <!-- Sayl Resto carries its own red, label included -->
+    <section class="bg-ground-10 py-12 -resto">
       <div class="container-col-2 flow-xs">
         <h2 class="h1 text-light-90 flow-xs2">
           <div class="text-light-50">Sayl Resto</div>
