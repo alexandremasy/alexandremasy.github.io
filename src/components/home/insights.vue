@@ -378,6 +378,8 @@ $ease: cubic-bezier(.22, .61, .36, 1);
     flex-direction: column;
     justify-content: space-between;
     padding: 24px;
+    // Each slide clips its own photo, so the zoomed photo of a waiting slide never shows at the edges.
+    overflow: hidden;
     transition: transform .75s var(--ease-out);
     will-change: transform;
 
