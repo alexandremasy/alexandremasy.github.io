@@ -59,6 +59,7 @@
   font-weight: 300;
   font-size: 46px;
   line-height: 1;
+  letter-spacing: -.03em;
 
   @media (min-width: 768px) { font-size: 72px; }
   @media (min-width: 1200px) { font-size: 100px; line-height: .96; }
@@ -69,6 +70,7 @@
   font-weight: 300;
   font-size: 36px;
   line-height: 1.15;
+  letter-spacing: -.02em;
 
   @media (min-width: 768px) { font-size: 60px; line-height: 1.1; }
 }

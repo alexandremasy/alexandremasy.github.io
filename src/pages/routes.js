@@ -15,7 +15,10 @@ const routes = [
     component: HomePage, 
     name: 'home',
     meta: {
-      hue: 'orange'
+      hue: 'orange',
+      ground: '#f4f3ee',
+      canvas: '#f4f3ee',
+      footerLead: 'If one of these questions is yours, let’s find out together where your market is moving.'
     }
   },
 

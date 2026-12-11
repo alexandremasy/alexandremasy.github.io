@@ -1,9 +1,10 @@
 <template>
-  <footer class="nav-footer pt-12 md:pt-20 pb-8 md:pb-10">
-    <div class="container-col-2 flow-s">
-      <!-- Contact -->
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
-        <h2 class="h1 text-light-90">Wanna talk?</h2>
+  <footer class="nav-footer">
+    <!-- Let's talk: a white card riding on the top of the dark footer -->
+    <div class="nav-footer__band g-wrap" :style="{ '--above': $route.meta.canvas || '#ffffff' }">
+      <div class="nav-footer__card">
+        <p class="t-body nav-footer__lead">{{ lead }}</p>
+        <h2 class="t-section nav-footer__title">Let’s talk</h2>
 
         <div class="nav-footer__actions">
           <a
@@ -40,11 +41,15 @@
           </a>
         </div>
       </div>
+    </div>
 
-      <!-- Copyright -->
-      <div class="flex items-center gap-4 border-t border-t-light-10 pt-6">
-        <branding-logo size="s" />
-        <p class="body4 text-light-40">©2006 - {{ currentYear }} Alexandre Masy</p>
+    <!-- Copyright -->
+    <div class="nav-footer__base">
+      <div class="g-wrap">
+        <div class="nav-footer__row">
+          <branding-logo size="s" />
+          <p class="t-meta-regular nav-footer__copy">© 2006 to {{ currentYear }} Alexandre Masy</p>
+        </div>
       </div>
     </div>
   </footer>
@@ -61,6 +66,11 @@ export default {
   },
 
   computed: {
+    // Each page can set its own invitation through the route meta.
+    lead(){
+      return this.$route.meta.footerLead || 'Working on a project like this one? Let’s find out together where your market is moving.'
+    },
+
     currentYear() {
       return new Date().getFullYear()
     }
@@ -84,12 +94,52 @@ export default {
 
 <style lang="scss" scoped>
 .nav-footer {
+  // Top half transparent so the card sits on the page, bottom half dark.
+  &__band {
+    position: relative;
+    padding-top: 0;
+    padding-bottom: 0;
+    background: linear-gradient(180deg, var(--above) 50%, var(--g-dark) 50%);
+    max-width: none;
+  }
+
+  &__card {
+    max-width: 1216px;
+    margin: 0 auto;
+    padding: 32px 20px;
+    border-radius: 8px;
+    background: var(--g-white);
+    border: 1px solid rgba(19, 20, 21, .08);
+    display: grid;
+    gap: 16px;
+
+    @media (min-width: 768px) { padding: 72px 80px; }
+
+    @media (min-width: 900px) {
+      grid-template-columns: 1fr auto;
+      column-gap: 40px;
+    }
+  }
+
+  &__lead { color: var(--g-muted); max-width: 340px; }
+  &__title { color: var(--g-ink); }
+  &__lead, &__title { grid-column: 1; }
+
   &__actions {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 8px;
+    margin-top: 16px;
 
-    @screen md { gap: 12px; }
+    @media (min-width: 768px) { gap: 12px; }
+
+    @media (min-width: 900px) {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      align-self: end;
+      margin-top: 0;
+    }
   }
 
   &__mail {
@@ -98,18 +148,22 @@ export default {
     gap: 8px;
     padding: 12px 16px 12px 20px;
     border-radius: 9999px;
-    background: theme('colors.light.90');
-    color: theme('colors.light.00');
-    font-family: theme('fontFamily.sans');
+    background: var(--g-ink);
+    color: #fff;
+    font-family: 'Barlow', sans-serif;
     font-size: .875rem;
     font-weight: 500;
     line-height: 1.5;
     white-space: nowrap;
     transition: background-color .3s;
 
-    &:hover { background-color: theme('colors.light.70'); }
+    &:hover { background-color: #3a3d3f; }
 
-    @screen md {
+    @media (max-width: 419px) {
+      svg { display: none; }
+    }
+
+    @media (min-width: 768px) {
       padding: 12px 20px 12px 24px;
       font-size: 1rem;
     }
@@ -120,22 +174,34 @@ export default {
     flex-shrink: 0;
     align-items: center;
     justify-content: center;
-    width: 44px;
-    height: 44px;
+    width: 40px;
+    height: 40px;
+    border-radius: 9999px;
+    border: 1px solid #d5d8d6;
+    color: var(--g-ink);
+    transition: border-color .3s;
 
-    @screen md {
+    &:hover { border-color: var(--g-ink); }
+
+    @media (min-width: 768px) {
       width: 50px;
       height: 50px;
     }
-    border-radius: 9999px;
-    border: 1px solid theme('colors.light.20');
-    color: theme('colors.light.70');
-    transition: border-color .3s, color .3s;
-
-    &:hover {
-      border-color: theme('colors.light.70');
-      color: theme('colors.light.90');
-    }
   }
+
+  &__base {
+    background: var(--g-dark);
+    padding: 16px 0 40px;
+  }
+
+  &__row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, .1);
+  }
+
+  &__copy { color: #9aa39d; }
 }
 </style>

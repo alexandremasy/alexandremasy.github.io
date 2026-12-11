@@ -3,7 +3,7 @@
     <div class="statement__headline">
       <p class="t-eyebrow statement__eyebrow">Senior Service and Experience Strategist</p>
       <h1 class="t-display statement__title">
-        The <span class="statement__circled">outside view<svg class="statement__circle" viewBox="0 0 381 122" fill="none" aria-hidden="true"><path d="M11.593 75.9472C-13.8231 14.331 210.686 -12.0759 342.002 11.3969C409.778 26.0675 392.834 102.354 231.866 117.025C104.785 128.761 -13.8231 111.156 3.12098 58.3426C20.065 14.331 189.506 -3.27358 371.654 2.59462" stroke-width="3" stroke-linecap="round" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg></span><br>
+        The <span class="statement__circled">outside<svg class="statement__circle" viewBox="0 0 381 122" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M11.593 75.9472C-13.8231 14.331 210.686 -12.0759 342.002 11.3969C409.778 26.0675 392.834 102.354 231.866 117.025C104.785 128.761 -13.8231 111.156 3.12098 58.3426C20.065 14.331 189.506 -3.27358 371.654 2.59462" stroke-width="3" stroke-linecap="round" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg></span> view<br>
         inside the company.
       </h1>
     </div>
@@ -41,9 +41,9 @@
 
   &__circle {
     position: absolute;
-    left: -.04em;
-    top: -.1em;
-    width: 108%;
+    left: -.1em;
+    top: -.02em;
+    width: calc(100% + .3em);
     height: 1.2em;
     color: var(--g-green);
     pointer-events: none;

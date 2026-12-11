@@ -2,7 +2,7 @@
   <header
     class="nav-header"
     :style="groundStyle">
-    <div class="container-col-2">
+    <div class="g-wrap">
       <router-link 
         class="inline-block"
         :to="{ name: 'home' }"

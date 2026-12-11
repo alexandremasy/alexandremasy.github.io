@@ -1,6 +1,6 @@
 <template>
   <section class="insights g-motion" aria-labelledby="insights-title" ref="root">
-    <div class="g-wrap">
+    <div class="g-wrap insights__wrap">
       <header class="insights__header">
         <p class="t-eyebrow insights__eyebrow">From market insights to business changes</p>
         <h2 id="insights-title" class="t-section insights__title">What changed once the market was read.</h2>
@@ -41,9 +41,9 @@
             </div>
             <div class="insights__found">
               <p class="t-lead-strong">How I found it</p>
-              <p class="t-body insights__muted">
-                <template v-for="(line, l) in item.found" :key="l">{{ line }}<br v-if="l < item.found.length - 1"></template>
-              </p>
+              <ul class="t-body insights__muted insights__list">
+                <li v-for="line in item.found" :key="line">{{ line }}</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -183,11 +183,20 @@ $ease: cubic-bezier(.22, .61, .36, 1);
 
 .insights {
   background: var(--g-white);
+  overflow: hidden;
   padding-top: 80px;
+  padding-bottom: 56px;
 
   @media (min-width: 768px) { padding-top: 120px; }
+  @media (min-width: 900px) { padding-bottom: 0; }
+
+  &__wrap {
+    display: flex;
+    flex-direction: column;
+  }
 
   &__header {
+    order: -2;
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -204,17 +213,17 @@ $ease: cubic-bezier(.22, .61, .36, 1);
 
   &__changes {
     position: relative;
-    min-height: 300px;
+    display: grid;
 
     @media (min-width: 900px) {
       grid-column: 1;
       grid-row: 1;
-      min-height: 456px;
     }
   }
 
   &__card {
     position: relative;
+    box-shadow: 0 24px 48px rgba(18, 21, 18, .18);
     overflow: hidden;
     border-radius: var(--g-radius);
     background: var(--g-dark);
@@ -275,8 +284,7 @@ $ease: cubic-bezier(.22, .61, .36, 1);
   &__context { color: rgba(255, 255, 255, .8); }
 
   &__column {
-    position: absolute;
-    inset: 0;
+    grid-area: 1 / 1;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -313,14 +321,26 @@ $ease: cubic-bezier(.22, .61, .36, 1);
 
   &__muted { color: var(--g-list); }
 
+  &__list {
+    padding-left: 18px;
+    list-style: disc;
+  }
+
   &__markets {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     margin-top: 32px;
+
+    // Mobile: the tabs come first, then the card, then what changed.
+    @media (max-width: 899px) {
+      margin-top: 0;
+      margin-bottom: 16px;
+      order: -1;
+    }
   }
 
   &__market {
     position: relative;
-    padding: 24px 0 64px;
+    padding: 16px 0;
     text-align: center;
     color: var(--g-ink);
     opacity: .45;
@@ -346,12 +366,11 @@ $ease: cubic-bezier(.22, .61, .36, 1);
   }
 
   &__line {
-    width: 100%;
-    opacity: 0;
-    transition: opacity .3s ease;
+    width: calc(100% + var(--g-gap));
+    background: #e4e2da;
   }
 
-  .is-active &__line { opacity: .25; }
+  &__market:last-child &__line { width: 100%; }
 
   &__progress { width: 0; }
   .is-active &__progress { width: 100%; }
