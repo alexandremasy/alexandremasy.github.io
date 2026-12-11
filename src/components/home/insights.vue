@@ -347,8 +347,9 @@ $ease: cubic-bezier(.22, .61, .36, 1);
     box-shadow: 0 24px 48px rgba(18, 21, 18, .18);
     overflow: hidden;
     border-radius: var(--g-radius);
-    // Safari ignores overflow + radius on moving children: clip-path holds on every browser.
-    clip-path: inset(0 round var(--g-radius));
+    // Safari lets moving children escape overflow + radius unless the card is its own layer.
+    isolation: isolate;
+    -webkit-transform: translateZ(0);
     background: var(--g-dark);
     height: 420px;
 
