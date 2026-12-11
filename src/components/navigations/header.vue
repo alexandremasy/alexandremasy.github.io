@@ -6,6 +6,7 @@
       <router-link 
         class="inline-block"
         :to="{ name: 'home' }"
+        @click="onLogo"
         @mouseenter="onMouseOver"
         @mouseleave="onMouseOut">
         <brand-logo 
