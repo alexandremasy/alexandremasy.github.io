@@ -1,0 +1,81 @@
+<template>
+  <header class="statement g-wrap">
+    <div class="statement__headline">
+      <p class="t-eyebrow statement__eyebrow">Senior Service and Experience Strategist</p>
+      <h1 class="t-display statement__title">
+        The <span class="statement__circled">outside view<svg class="statement__circle" viewBox="0 0 381 122" fill="none" aria-hidden="true"><path d="M11.593 75.9472C-13.8231 14.331 210.686 -12.0759 342.002 11.3969C409.778 26.0675 392.834 102.354 231.866 117.025C104.785 128.761 -13.8231 111.156 3.12098 58.3426C20.065 14.331 189.506 -3.27358 371.654 2.59462" stroke-width="3" stroke-linecap="round" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg></span><br>
+        inside the company.
+      </h1>
+    </div>
+
+    <p class="statement__lead">Twenty years reading markets and turning them into experience strategies that ship, from restaurants to public services to banking.</p>
+
+    <a class="statement__cta t-meta" href="#how-i-work">
+      <span class="statement__cta-line" aria-hidden="true"></span>
+      SEE HOW I WORK
+    </a>
+  </header>
+</template>
+
+<style lang="scss" scoped>
+.statement {
+  padding-top: 40px;
+  padding-bottom: 64px;
+
+  @media (min-width: 768px) {
+    padding-top: 72px;
+    padding-bottom: 96px;
+  }
+
+  &__eyebrow { color: var(--g-green); }
+
+  &__title {
+    margin-top: 24px;
+    color: var(--g-ink-soft);
+  }
+
+  &__circled {
+    position: relative;
+    white-space: nowrap;
+  }
+
+  &__circle {
+    position: absolute;
+    left: -.04em;
+    top: -.1em;
+    width: 108%;
+    height: 1.2em;
+    color: var(--g-green);
+    pointer-events: none;
+  }
+
+  &__lead {
+    margin-top: 36px;
+    max-width: 760px;
+    color: var(--g-ink-soft);
+    font-family: 'Barlow', sans-serif;
+    font-size: 20px;
+    line-height: 1.4;
+
+    @media (min-width: 768px) { font-size: 26px; line-height: 1.38; }
+  }
+
+  &__cta {
+    margin-top: 36px;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--g-ink-soft);
+    letter-spacing: .02em;
+  }
+
+  &__cta-line {
+    width: 28px;
+    height: 1.5px;
+    background: var(--g-green);
+    transition: width .3s ease;
+  }
+
+  &__cta:hover &__cta-line { width: 44px; }
+}
+</style>
