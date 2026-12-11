@@ -41,6 +41,7 @@ import { useRouter } from 'vue-router'
 import Lenis from 'lenis'
 import 'lenis/dist/lenis.css'
 import { autoReveal } from './utils/reveal'
+import Events from './utils/events'
 
 // What rises into view on each page. Elements nested in a match are skipped.
 const REVEALED = [
@@ -76,6 +77,11 @@ function onAnchor(event){
   lenis.scrollTo(target, { offset: -24, duration: 1.4 })
 }
 
+function onScrollTop(){
+  if (lenis) lenis.scrollTo(0, { duration: 1.2 })
+  else window.scrollTo({ top: 0, behavior: 'smooth' })
+}
+
 function onBeforeEnter(){
   if (lenis) lenis.scrollTo(0, { immediate: true, force: true })
   else window.scrollTo(0, 0)
@@ -91,6 +97,7 @@ onMounted(() => {
     frame = requestAnimationFrame(raf)
   }
   document.addEventListener('click', onAnchor)
+  Events.$on('scroll.top', onScrollTop)
   router.isReady().then(() => nextTick(() => {
     autoReveal(document.querySelector('main.home, .case-g'), REVEALED)
   }))
