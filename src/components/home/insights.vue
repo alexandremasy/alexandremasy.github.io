@@ -17,7 +17,7 @@
           @pointermove="onMove"
           @pointerup="onUp"
           @pointercancel="onCancel"
-          @lostpointercapture="onCancel">
+          @lostpointercapture.self="onCancel">
           <article
             v-for="(item, i) in items"
             :key="item.key"
