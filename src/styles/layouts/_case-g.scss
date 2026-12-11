@@ -63,6 +63,7 @@
 
   // Each case keeps its own colour for its labels.
   &.-sayl { --case-accent: #{theme('colors.teal.60')}; }
+  &.-sayl .-resto { --case-accent: #{theme('colors.red.50')}; }
   &.-idf { --case-accent: #{theme('colors.ground.40')}; }
   &.-cdm { --case-accent: #{theme('colors.cdm.60')}; }
   &.-myexperts { --case-accent: #{theme('colors.gold.50')}; }
