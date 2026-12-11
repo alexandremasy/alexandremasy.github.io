@@ -1,0 +1,148 @@
+////////////////////////////////////////////////////
+//
+//	Home G language: grid, colours, type styles.
+//	Mirrors the local text styles of the Figma file
+//	"alexandremasy - cases" (page "Iterations · home & case").
+//
+////////////////////////////////////////////////////
+
+:root {
+  --g-canvas: #f4f3ee;
+  --g-white: #ffffff;
+  --g-ink: #131415;
+  --g-ink-soft: #161816;
+  --g-muted: #6e7a81;
+  --g-list: #5a666d;
+  --g-line: #cfccc2;
+  --g-green: #006e4a;
+  --g-gold: #b4924b;
+  --g-dark: #121512;
+  --g-accent: #a8d3c0;
+  --g-beige: #c9b99a;
+
+  --g-gutter: 20px;
+  --g-gap: 16px;
+  --g-radius: 6px;
+
+  @media (min-width: 768px) { --g-gutter: 40px; }
+  @media (min-width: 1200px) { --g-gutter: 112px; }
+}
+
+// Content box: 1216 wide on a 1440 screen, three columns of 395 with gaps of 16.
+.g-wrap {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--g-gutter);
+  padding-right: var(--g-gutter);
+}
+
+.g-cols {
+  display: grid;
+  gap: var(--g-gap);
+  grid-template-columns: minmax(0, 1fr);
+
+  @media (min-width: 900px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+////////////////////////////////////////////////////
+//
+//	Type styles
+//
+////////////////////////////////////////////////////
+
+.t-display {
+  font-family: 'Bitter', serif;
+  font-weight: 300;
+  font-size: 46px;
+  line-height: 1;
+
+  @media (min-width: 768px) { font-size: 72px; }
+  @media (min-width: 1200px) { font-size: 100px; line-height: .96; }
+}
+
+.t-section {
+  font-family: 'Bitter', serif;
+  font-weight: 300;
+  font-size: 36px;
+  line-height: 1.15;
+
+  @media (min-width: 768px) { font-size: 60px; line-height: 1.1; }
+}
+
+.t-step {
+  font-family: 'Bitter', serif;
+  font-weight: 300;
+  font-size: 28px;
+  line-height: 1.2;
+
+  @media (min-width: 768px) { font-size: 40px; line-height: 1.2; }
+}
+
+.t-card {
+  font-family: 'Bitter', serif;
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 1.33;
+
+  @media (min-width: 768px) { font-size: 24px; line-height: 1.3; }
+}
+
+.t-headline {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+
+  @media (min-width: 768px) { font-size: 38px; line-height: 1.32; }
+}
+
+.t-lead,
+.t-lead-strong {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.45;
+
+  @media (min-width: 768px) { font-size: 22px; line-height: 1.36; }
+}
+
+.t-lead-strong { font-weight: 600; }
+
+.t-eyebrow {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.4;
+
+  @media (min-width: 768px) { font-size: 18px; line-height: 1.33; }
+}
+
+.t-body {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+
+  @media (min-width: 768px) { font-size: 17px; line-height: 1.53; }
+}
+
+.t-meta,
+.t-meta-regular {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.t-meta-regular { font-weight: 400; }
+
+@media (prefers-reduced-motion: reduce) {
+  .g-motion * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
