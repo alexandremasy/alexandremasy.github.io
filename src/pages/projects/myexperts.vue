@@ -1,5 +1,5 @@
 <template>
-  <div class="flow myexperts">
+  <div class="case-g flow myexperts">
     <!-- Intro -->
     <section class="intro bg-ground-10">
       <div class="container-col-2 flow-s">
@@ -222,37 +222,23 @@
       </div>
     </section>
 
-    <!-- Next :: Sayl -->
-    <footer class="nav-next-case">
-      <div class="container-col-2">
-        <router-link
-          :to="{ name: 'case-sayl' }"
-          class="nav-next-case__link"
-          @mouseenter="onMouseOver($event, 'teal')"
-          @mouseleave="onMouseOut">
-          <span class="nav-next-case__intro">
-            <span>Read the next case</span>
-            <icon
-              class="ml-2 text-ground-40"
-              glyph="arrow-right"
-              />
-          </span>
-          <h3 class="nav-next-case__label">
-            <div class="text-teal-60">Sayl</div>
-            <div>Serve better. Serve more.</div>
-          </h3>
-        </router-link>
-      </div>
-    </footer>
+    <!-- Next case -->
+    <next-case
+      to="case-sayl"
+      name="Sayl"
+      line="Restaurants switched to pickup and delivery during the lockdowns, and stayed open."
+      hue="teal" />
   </div>
 </template>
 
 <script>
+import NextCase from '../../components/navigations/next-case.vue'
 import MarqueeText from 'vue-marquee-text-component'
 import Events from '../../utils/events'
 
 export default {
   components: {
+    NextCase,
     MarqueeText
   },
 
@@ -327,14 +313,14 @@ export default {
 .myexperts {
   // On mobile the site's container is full-bleed; the case text keeps a one-column margin.
   .container {
-    padding-left: var(--col-1);
-    padding-right: var(--col-1);
+    padding-left: var(--g-gutter);
+    padding-right: var(--g-gutter);
   }
 
   // The intro sits on cream, which runs down to the middle of the hero band.
   & > .intro + .myexperts__showcase {
     margin-top: 0;
-    background: linear-gradient(to bottom, theme('colors.ground.10') 50%, transparent 50%);
+    background: linear-gradient(to bottom, var(--g-canvas) 50%, transparent 50%);
   }
 
   &__band {
@@ -406,7 +392,8 @@ export default {
   }
 
   @screen md {
-    &__item--audit { width: 63.6%; }
+    &__item--audit { width: 66%; }
+    &__item--audit + &__group { flex: 1; }
     &__item--production { width: 66%; }
   }
 

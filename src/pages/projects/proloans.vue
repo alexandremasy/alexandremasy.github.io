@@ -1,5 +1,5 @@
 <template>
-  <div class="flow proloans">
+  <div class="case-g flow proloans">
     <!-- Intro -->
     <section class="intro bg-forest-10 pb-12 md:pb-24">
       <div class="container-col-2 flow-s">
@@ -240,32 +240,17 @@
       </div>
     </section>
 
-    <!-- Next :: MyExperts -->
-    <footer class="nav-next-case">
-      <div class="container-col-2">
-        <router-link
-          :to="{ name: 'case-myexperts' }"
-          class="nav-next-case__link"
-          @mouseenter="onMouseOver($event, 'gold')"
-          @mouseleave="onMouseOut">
-          <span class="nav-next-case__intro">
-            <span>Read the next case</span>
-            <icon
-              class="ml-2 text-ground-40"
-              glyph="arrow-right"
-              />
-          </span>
-          <h3 class="nav-next-case__label">
-            <div class="text-gold-50">MyExperts</div>
-            <div>From newsletter to platform.</div>
-          </h3>
-        </router-link>
-      </div>
-    </footer>
+    <!-- Next case -->
+    <next-case
+      to="case-myexperts"
+      name="MyExperts"
+      line="Advisors now open client conversations with the bank’s platform, reaching more clients in every segment."
+      hue="gold" />
   </div>
 </template>
 
 <script>
+import NextCase from '../../components/navigations/next-case.vue'
 import MarqueeText from 'vue-marquee-text-component'
 import Events from '../../utils/events'
 
@@ -279,6 +264,7 @@ const WALL_ROWS = 9
 
 export default {
   components: {
+    NextCase,
     MarqueeText
   },
 

@@ -37,6 +37,12 @@
     }
   }
 
+  // The canvas runs down to the middle of the first visual.
+  > .intro + figure {
+    margin-top: 0;
+    background: linear-gradient(to bottom, var(--g-canvas) 50%, transparent 50%);
+  }
+
   ////////////////////////////////////////////////////
   //	Section heads: a gold label over the title
   ////////////////////////////////////////////////////

@@ -1,5 +1,5 @@
 <template>
-  <div class="flow">
+  <div class="case-g flow">
     <!-- Intro -->
     <section class="intro">
       <div class="container-col-2 flow-s">
@@ -162,37 +162,23 @@
       </div>
     </section>
 
-    <!-- Next :: CDM -->
-    <footer class="nav-next-case">
-      <div class="container-col-2">
-        <router-link
-          :to="{ name: 'case-cdm' }"
-          class="nav-next-case__link"
-          @mouseenter="onMouseOver($event, 'blue')"
-          @mouseleave="onMouseOut">
-          <span class="nav-next-case__intro">
-            <span>Read the next case</span> 
-            <icon 
-              class="ml-2 text-cdm-50"
-              glyph="arrow-right" 
-              />
-          </span>
-          <h3 class="nav-next-case__label">
-            <div>A digital home for</div>
-            <div class="text-cdm-60">La Cité des Métiers of Brussels</div>
-          </h3>
-        </router-link>
-      </div>
-    </footer>
+    <!-- Next case -->
+    <next-case
+      to="case-cdm"
+      name="La Cité des Métiers, Actiris"
+      line="A team new to design now builds and runs its own guidance service, online and on site."
+      hue="blue" />
   </div>
 </template>
 
 <script>
+import NextCase from '../../components/navigations/next-case.vue'
 import MediaImage from '../../components/media/image.vue'
 import Events from '../../utils/events'
 
 export default { 
   components: {
+    NextCase,
     MediaImage
   },
 

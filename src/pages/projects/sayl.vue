@@ -1,5 +1,5 @@
 <template>
-  <div class="flow">
+  <div class="case-g flow">
     <!-- Intro -->
     <section class="intro">
       <div class="container-col-2 flow-s">
@@ -254,32 +254,17 @@
       </div>
     </section>
 
-    <!-- Next :: IDF -->
-    <footer class="nav-next-case">
-      <div class="container-col-2">
-        <router-link
-          :to="{ name: 'case-idf' }"
-          class="nav-next-case__link"
-          @mouseenter="onMouseOver($event, 'orange')"
-          @mouseleave="onMouseOut">
-          <span class="nav-next-case__intro">
-            <span>Read the next case</span> 
-            <icon 
-              class="ml-2 text-ground-40"
-              glyph="arrow-right" 
-              />
-          </span>
-          <h3 class="nav-next-case__label">
-            <div>International Duty Free E-Shop</div>
-            <div class="text-ground-40">Lagardere Travel Retail Belgium</div>
-          </h3>
-        </router-link>
-      </div>
-    </footer>
+    <!-- Next case -->
+    <next-case
+      to="case-idf"
+      name="International Duty Free"
+      line="Travellers now shop their duty free before the trip and collect it at the airport."
+      hue="orange" />
   </div>
 </template>
 
 <script>
+import NextCase from '../../components/navigations/next-case.vue'
 import MediaGrid from '../../components/media/grid.vue'
 import MediaImage from '../../components/media/image.vue'
 import MediaVideo from '../../components/media/video.vue'
@@ -288,6 +273,7 @@ import Events from '../../utils/events'
 
 export default {
   components: {
+    NextCase,
     MediaGrid,
     MediaImage,
     MediaVideo,

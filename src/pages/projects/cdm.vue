@@ -1,5 +1,5 @@
 <template>
-  <div class="flow">
+  <div class="case-g flow">
     <!-- Intro -->
     <section class="intro">
       <div class="container-col-2 flow-s">
@@ -152,37 +152,23 @@
       </div>
     </section>
 
-    <!-- Next :: Sayl -->
-    <footer class="nav-next-case">
-      <div class="container-col-2">
-        <router-link
-          :to="{ name: 'case-sayl' }"
-          class="nav-next-case__link"
-          @mouseenter="onMouseOver($event, 'teal')"
-          @mouseleave="onMouseOut">
-          <span class="nav-next-case__intro">
-            <span>Read the next case</span> 
-            <icon 
-              class="ml-2 text-light-40"
-              glyph="arrow-right" 
-              />
-          </span>
-          <h3 class="nav-next-case__label">
-            <div class="text-teal-60">Sayl</div>
-            <div>Serve better. Serve more.</div>
-          </h3>
-        </router-link>
-      </div>
-    </footer>
+    <!-- Next case -->
+    <next-case
+      to="case-sayl"
+      name="Sayl"
+      line="Restaurants switched to pickup and delivery during the lockdowns, and stayed open."
+      hue="teal" />
   </div>
 </template>
 
 <script>
+import NextCase from '../../components/navigations/next-case.vue'
 import MediaImage from '../../components/media/image.vue'
 import Events from '../../utils/events'
 
 export default {
   components: {
+    NextCase,
     MediaImage
   },
 

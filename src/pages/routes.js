@@ -28,7 +28,8 @@ const routes = [
     component: SaylPage, 
     name: 'case-sayl',
     meta: {
-      hue: 'teal'
+      hue: 'teal',
+      ground: '#f4f3ee'
     }
   },
   
@@ -38,7 +39,8 @@ const routes = [
     component: IDFPage, 
     name: 'case-idf',
     meta: {
-      hue: 'orange'
+      hue: 'orange',
+      ground: '#f4f3ee'
     }
   },
   
@@ -49,7 +51,8 @@ const routes = [
     component: CDMPage, 
     name: 'case-cdm',
     meta: {
-      hue: 'blue'
+      hue: 'blue',
+      ground: '#f4f3ee'
     }
   },
 
@@ -60,7 +63,7 @@ const routes = [
     name: 'case-myexperts',
     meta: {
       hue: 'gold',
-      ground: '#FBF9F5'
+      ground: '#f4f3ee'
     }
   },
 
@@ -72,7 +75,7 @@ const routes = [
     name: 'case-proloans',
     meta: {
       hue: 'forest',
-      ground: '#EFF5F2',
+      ground: '#f4f3ee',
       contact: '#006E4A'
     }
   },
