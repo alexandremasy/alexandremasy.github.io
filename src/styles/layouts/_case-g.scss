@@ -1,0 +1,111 @@
+////////////////////////////////////////////////////
+//
+//	Case pages in the Home G language.
+//	The story, sections and visuals of each case stay as they are;
+//	only the grid, the type and the colours follow the home.
+//
+////////////////////////////////////////////////////
+
+.case-g {
+  background: var(--g-white);
+
+  // Grid: content 1216 wide, text in a column of 806.
+  .container,
+  .container-col-2 {
+    max-width: 1440px;
+    padding-left: var(--g-gutter);
+    padding-right: var(--g-gutter);
+  }
+
+  .md\:pr-col-2 {
+    max-width: 806px;
+    padding-right: 0;
+  }
+
+  // Warm sections, like the home canvas.
+  .bg-ground-10,
+  .bg-forest-10 { background-color: var(--g-canvas); }
+
+  > .intro {
+    background-color: var(--g-canvas);
+    padding-top: 40px;
+    padding-bottom: 56px;
+
+    @media (min-width: 768px) {
+      padding-top: 72px;
+      padding-bottom: 96px;
+    }
+  }
+
+  ////////////////////////////////////////////////////
+  //	Section heads: a gold label over the title
+  ////////////////////////////////////////////////////
+
+  h1.h1,
+  h2.h1 {
+    @extend .t-section;
+    color: var(--g-ink);
+
+    > div:first-child {
+      @extend .t-lead-strong;
+      color: var(--g-gold);
+      margin-bottom: 8px;
+    }
+
+    > div + div { color: var(--g-ink); }
+  }
+
+  // Statement paragraphs and scrolling bands.
+  p.h1,
+  .marquee-text-wrap.h1,
+  .marquee-text-wrap .h1 {
+    @extend .t-step;
+  }
+
+  // Small labels: the business wanted, challenges, approach.
+  .h3 {
+    @extend .t-eyebrow;
+    color: var(--g-gold);
+  }
+
+  // Role and context in the intro; "some of the deliverables" further down.
+  .intro .h4 {
+    @extend .t-meta;
+    color: var(--g-ink);
+  }
+
+  h3.h4 {
+    @extend .t-card;
+    color: var(--g-ink);
+  }
+
+  ////////////////////////////////////////////////////
+  //	Body text
+  ////////////////////////////////////////////////////
+
+  .body1,
+  .body2 {
+    @extend .t-lead;
+  }
+
+  .body3 { @extend .t-body; }
+
+  .body4 { @extend .t-meta-regular; }
+
+  .text-light-60 { color: var(--g-muted); }
+  .text-gold-50 { color: var(--g-gold); }
+
+  ////////////////////////////////////////////////////
+  //	Visuals: one radius everywhere
+  ////////////////////////////////////////////////////
+
+  .rounded,
+  .rounded-tl,
+  .media-image-slider__media,
+  .media-grid,
+  figure img {
+    border-radius: var(--g-radius);
+  }
+
+  .rounded-full { border-radius: 9999px; }
+}
