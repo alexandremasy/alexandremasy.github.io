@@ -67,10 +67,10 @@ const routes = [
     }
   },
 
-  // Pro Loans Ecosystem: shared on demand only. The path is random, never
-  // linked from the site, and kept out of the sitemap, robots.txt and llms.txt.
+  // Pro Loans Ecosystem. The old on-demand path stays as an alias so links already shared keep working.
   {
-    path: '/cases/c7a97456c8',
+    path: '/cases/proloans',
+    alias: '/cases/c7a97456c8',
     component: () => import('./projects/proloans.vue'),
     name: 'case-proloans',
     meta: {

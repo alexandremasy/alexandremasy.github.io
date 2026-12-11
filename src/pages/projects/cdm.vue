@@ -154,10 +154,10 @@
 
     <!-- Next case -->
     <next-case
-      to="case-sayl"
-      name="Sayl"
-      line="Restaurants switched to pickup and delivery during the lockdowns, and stayed open."
-      hue="teal" />
+      to="case-proloans"
+      name="Pro Loans Ecosystem"
+      line="Business loans are being rebuilt with AI as one experience for clients and advisors, with time to credit dropping at every release until 2030."
+      hue="forest" />
   </div>
 </template>
 
