@@ -8,12 +8,23 @@
 
       <div class="insights__slides g-cols">
         <!-- Card: photo, client, the claim -->
-        <div class="insights__card">
+        <!-- Swipe or drag the card to move between markets -->
+        <div
+          ref="card"
+          class="insights__card"
+          :class="{ 'is-dragging': dragging }"
+          :style="{ '--dir': dir }"
+          @pointerdown="onDown"
+          @pointermove="onMove"
+          @pointerup="onUp"
+          @pointercancel="onCancel"
+          @lostpointercapture="onCancel">
           <article
             v-for="(item, i) in items"
             :key="item.key"
             class="insights__content"
             :class="state(i)"
+            :style="slideStyle(i)"
             :aria-hidden="i !== active">
             <img class="insights__photo" :src="item.photo" alt="" loading="lazy">
             <div class="insights__tint"></div>
