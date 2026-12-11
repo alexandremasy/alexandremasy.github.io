@@ -1,0 +1,80 @@
+# Alexandre Masy
+
+> Senior Service and Experience Strategist. Twenty years reading markets and turning them into experience strategies that ship, from restaurants to public services to banking.
+
+Alexandre Masy is a creative product strategist with 20+ years across technology, design and business. He shapes products, services and the ecosystems around them in complex, multi-stakeholder environments, turning ambiguous challenges and market shifts into product visions, operating models and roadmaps that organisations can deliver. From Human + AI transformation to hands-on product ownership, he connects strategy with execution.
+
+He works as a Business Designer at BNP Paribas Fortis until December 2026.
+
+## Contact
+
+- Email: hello@alexandremasy.com
+- Website: https://alexandremasy.com
+- LinkedIn: https://www.linkedin.com/in/alexandremasy/
+- Dribbble: https://dribbble.com/alexandremasy
+- GitHub: https://github.com/alexandremasy
+- Instagram: https://www.instagram.com/alexandremasy/
+
+## Selected Work
+
+### Pro Loans Ecosystem, BNP Paribas Fortis (2025 to 2026)
+Role: Business Designer, Ideation lead
+Context: BNP Paribas Fortis, professional lending
+Case: https://alexandremasy.com/cases/proloans
+
+Professional loans fund the projects of entrepreneurs and companies, and hundreds of people at BNP Paribas Fortis work on producing them, from the advisor to risk, operations and IT. Their tools and rules depended on the type of credit, and data was entered again and again at each handover. Alexandre built the case that launched a transformation programme of the whole chain, then led the work that gave it one target picture.
+
+Key achievements:
+- Led the ideation that gave the programme one target picture, and handed leadership a phased roadmap with the first release ready to start
+- Competing project requests gave way to one product direction, kept on track by a governance body that arbitrates priorities
+- Delivery now builds on one data model and one experience for clients and employees, and time-to-credit drops with every release
+- The model is now being extended across the BNP Paribas Group
+
+### MyExperts, BNP Paribas Fortis (2022 to 2023)
+Role: Concept Designer, Service Designer
+Context: External consultant (Movify) at BNP Paribas Fortis, CCE-I Concept & UX
+Case: https://alexandremasy.com/cases/myexperts
+
+MyExperts is BNP Paribas Fortis' exclusive content hub for priority, private and wealth clients: economy, investment and wealth planning, explained by internal and external experts. The platform had been stalling for a few years when Alexandre was asked to rethink it. He made the case for its hidden value: a platform where clients learn from these experts, and advisors bring it into the client conversation.
+
+Key achievements:
+- Platform audit and client research: 89% of visits came from email, most readers left after one article, and the active audience was ageing
+- Shaped each concept in workshops with the teams who would carry it, through the same gates: client tests, feasibility, decision committee, budgeting
+- The platform rework shipped in steps; MyExperts reached 15 to 40% of its audience depending on the segment
+- Advisors now use MyExperts during client contacts, as documentation and a basis for discussion
+
+### Sayl — Hospitality Digitalisation Platform (2018–2021)
+Role: Product Owner, Product Design, Brand Design
+Duration: 42 months (June 2018 – November 2021)
+Context: Startup / Scale-up
+
+Sayl is a best-in-class omnichannel platform that helps hospitality businesses digitalize their operations. Alexandre was the sole designer in a small tech team, responsible for the full product design across the platform: an online and offline shopping experience, a kitchen display system, and a merchant management web application.
+
+Key achievements:
+- Designed 50+ user flows, 20 fully tested prototypes, 200+ views across 5 languages
+- Built a design system with 100+ components and 500+ icons
+- When he left in 2021, the platform served 100+ restaurants across Europe and processed 10.000+ orders weekly
+- Designed and implemented the full Sayl brand identity (logo, brand guide, design system)
+
+### International Duty Free — Lagardère Travel Retail Belgium (2019)
+Role: UX Design, Visual Design, Web Design
+Duration: 8 months (February 2019 – October 2019)
+Context: Startup / Scale-up, alongside Sayl
+
+Designed a premium e-commerce experience for the historical duty-free leader in Belgium, present at Brussels Zaventem airport, Brussels-South Charleroi airport, and Brussels South train station. The challenge was to blend a luxury brand aesthetic with the specific constraints of duty-free e-commerce (double pricing, purchase flows tied to flight schedules).
+
+Key achievements:
+- Designed a consistent shopping experience across web, mobile, and kiosk
+- The e-shop was approved by Dior as one of few authorised resellers online
+
+### La Cité des Métiers — Brussels (2017–2018)
+Role: UX Design, Visual Design, Web Design, Design Methodology Coach
+Duration: 8 months (October 2017 – May 2018)
+Context: External Consultant at Actiris
+
+Created the digital home for La Cité des Métiers, a professional guidance center initiated by Actiris in Brussels, open to everyone regardless of age, status, or qualification level. Alexandre worked as an external consultant embedded within the Actiris team.
+
+Key achievements:
+- Designed online and in-situ digital experience (including kiosks)
+- Organised workshops to onboard the internal team on design methodology (discover, explore, test, listen)
+- Coached the Actiris design and development team to ensure long-term autonomy on the project
