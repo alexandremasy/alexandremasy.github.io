@@ -10,9 +10,8 @@
         </div>
         <figure class="work__visual">
           <img class="work__cover" src="/statics/home/work-bnp.jpg" alt="Pro Loans ecosystem workshop" loading="lazy">
-          <on-request name="Pro Loans Ecosystem" :revealed="revealed" />
         </figure>
-      </article>
+      </router-link>
 
       <router-link class="work__card" :to="{ name: 'case-myexperts' }" data-case="MyExperts" @mouseenter="onOver($event, 'gold')" @mouseleave="onOut">
         <div class="work__text">
@@ -83,17 +82,11 @@
 </template>
 
 <script>
-import OnRequest from '../badges/on-request.vue'
 import track from '../../utils/track'
 import Events from '../../utils/events'
 
 export default {
   name: 'HomeWork',
-  components: { OnRequest },
-
-  data(){
-    return { revealed: false }
-  },
 
   methods: {
     onOver(event, hue){
