@@ -1,6 +1,14 @@
 <template>
   <nav-header />
-  <router-view />
+  <router-view v-slot="{ Component, route }">
+    <transition
+      name="page"
+      mode="out-in"
+      @before-enter="onBeforeEnter"
+      @after-enter="onAfterEnter">
+      <component :is="Component" :key="route.path" />
+    </transition>
+  </router-view>
   <nav-footer />
   <branding-cursor />
 
