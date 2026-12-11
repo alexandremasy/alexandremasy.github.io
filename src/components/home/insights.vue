@@ -357,9 +357,21 @@ $ease: cubic-bezier(.22, .61, .36, 1);
       grid-column: 2 / span 2;
       grid-row: 1;
     }
+
+    // The card can be swiped (touch) or dragged (mouse); vertical scrolling stays free.
+    touch-action: pan-y;
+    user-select: none;
+    cursor: grab;
+    transition: transform .5s var(--ease-out);
+
+    &.is-dragging {
+      cursor: grabbing;
+      transform: scale(.985);
+    }
   }
 
-  // Slides: the active one in place, the previous one leaving, the others waiting on the right.
+  // Slides: the active one in place, the previous one leaving on the side it was pushed to,
+  // the others waiting on the side the next one comes from (--dir: 1 forward, -1 back).
   &__content {
     position: absolute;
     inset: 0;
@@ -367,13 +379,14 @@ $ease: cubic-bezier(.22, .61, .36, 1);
     flex-direction: column;
     justify-content: space-between;
     padding: 24px;
-    transition: transform .8s var(--ease-in-out);
+    transition: transform .75s var(--ease-out);
+    will-change: transform;
 
     @media (min-width: 768px) { padding: 36px 36px 40px; }
 
     &.is-active { transform: translateX(0); }
-    &.is-leaving { transform: translateX(-100%); }
-    &.is-waiting { transform: translateX(100%); transition: none; }
+    &.is-leaving { transform: translateX(calc(var(--dir) * -100%)); }
+    &.is-waiting { transform: translateX(calc(var(--dir) * 100%)); transition: none; }
   }
 
   &__photo,
