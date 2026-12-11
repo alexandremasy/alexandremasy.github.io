@@ -36,7 +36,8 @@ import NavFooter from './components/navigations/footer.vue'
 
 import BrandingCursor from './components/brandings/cursor.vue'
 
-import { onMounted, onBeforeUnmount } from 'vue'
+import { onMounted, onBeforeUnmount, nextTick } from 'vue'
+import { useRouter } from 'vue-router'
 import Lenis from 'lenis'
 import 'lenis/dist/lenis.css'
 import { autoReveal } from './utils/reveal'
@@ -56,6 +57,7 @@ const REVEALED = [
   '.next-case'
 ]
 
+const router = useRouter()
 let lenis = null
 let frame = null
 
@@ -89,7 +91,9 @@ onMounted(() => {
     frame = requestAnimationFrame(raf)
   }
   document.addEventListener('click', onAnchor)
-  autoReveal(document.querySelector('main, .case-g'), REVEALED)
+  router.isReady().then(() => nextTick(() => {
+    autoReveal(document.querySelector('main.home, .case-g'), REVEALED)
+  }))
   autoReveal(document.querySelector('.nav-footer'), ['.nav-footer__card'])
 })
 

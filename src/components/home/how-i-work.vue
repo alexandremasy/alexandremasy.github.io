@@ -240,6 +240,8 @@ $off: #2c302d;
 
   &__step-title { color: #7a827c; transition: color .6s ease; }
   &__step-desc { color: #626a64; transition: color .6s ease; }
+  &__step:hover &__step-title { color: #d8ddd9; }
+  &__step:hover &__mark { transform: scale(1.1); }
   .is-active &__step-title { color: #fff; }
   .is-active &__step-desc { color: #b4bcb7; }
 
@@ -258,7 +260,8 @@ $off: #2c302d;
     overflow: hidden;
     transform-origin: 50% 50%;
     box-shadow: 0 -8px 32px rgba(0, 0, 0, .45);
-    transition: transform .9s $ease, opacity .9s $ease;
+    transition: transform 1s var(--ease-out), opacity .8s ease;
+    will-change: transform, opacity;
 
     img {
       width: 100%;

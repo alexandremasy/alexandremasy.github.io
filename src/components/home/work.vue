@@ -6,8 +6,8 @@
       <article
         class="work__card -wide"
         tabindex="0"
-        @mouseenter="revealed = true"
-        @mouseleave="revealed = false"
+        @mouseenter="revealed = true; onOver($event, 'forest')"
+        @mouseleave="revealed = false; onOut()"
         @focusin="revealed = true"
         @focusout="revealed = false"
         @click="revealed = true">
@@ -22,13 +22,14 @@
         </figure>
       </article>
 
-      <router-link class="work__card" :to="{ name: 'case-myexperts' }" data-case="MyExperts">
+      <router-link class="work__card" :to="{ name: 'case-myexperts' }" data-case="MyExperts" @mouseenter="onOver($event, 'gold')" @mouseleave="onOut">
         <div class="work__text">
           <p class="t-meta work__sector">Private banking and wealth · BNP Paribas Fortis</p>
           <h3 class="t-card work__title">Advisors now open client conversations with the bank’s platform, reaching more clients in every segment.</h3>
           <p class="t-body work__role">I found out why clients left after one article, then reshaped the platform with the teams who run it.</p>
         </div>
-        <figure class="work__visual" style="background-image: url(/statics/home/work-myexperts-bg.jpg)">
+        <figure class="work__visual -myexperts">
+          <i class="work__blob -b1"></i><i class="work__blob -b2"></i><i class="work__blob -b3"></i>
           <div class="work__phone">
             <div class="work__screen">
               <div class="work__screens">
@@ -41,24 +42,27 @@
         </figure>
       </router-link>
 
-      <router-link class="work__card" :to="{ name: 'case-sayl' }" data-case="Sayl">
+      <router-link class="work__card" :to="{ name: 'case-sayl' }" data-case="Sayl" @mouseenter="onOver($event, 'teal')" @mouseleave="onOut">
         <div class="work__text">
           <p class="t-meta work__sector">Hospitality · Sayl</p>
           <h3 class="t-card work__title">During the Covid lockdowns, restaurants switched to pickup and delivery at the press of a button, and stayed open.</h3>
           <p class="t-body work__role">I designed one platform around how restaurants sell, cook and bring guests back. When I left, it ran 100+ restaurants and 10.000+ orders a week.</p>
         </div>
-        <figure class="work__visual">
-          <img class="work__cover" src="/statics/home/work-sayl.png" alt="Sayl" loading="lazy">
+        <figure class="work__visual -sayl">
+          <img class="work__mark -m1" src="/statics/home/sayl-mark.svg" alt="" aria-hidden="true">
+          <img class="work__mark -m2" src="/statics/home/sayl-mark.svg" alt="" aria-hidden="true">
+          <img class="work__logo" src="/statics/home/sayl-logo.svg" alt="Sayl">
         </figure>
       </router-link>
 
-      <router-link class="work__card" :to="{ name: 'case-idf' }" data-case="International Duty Free">
+      <router-link class="work__card" :to="{ name: 'case-idf' }" data-case="International Duty Free" @mouseenter="onOver($event, 'orange')" @mouseleave="onOut">
         <div class="work__text">
           <p class="t-meta work__sector">Travel retail · International Duty Free</p>
           <h3 class="t-card work__title">Travellers now shop their duty free before the trip and collect it at the airport.</h3>
           <p class="t-body work__role">I designed the e-shop, aligned the operator, airports and brands on it, and followed it through to delivery.</p>
         </div>
-        <figure class="work__visual" style="background-image: url(/statics/home/work-idf-bg.jpg)">
+        <figure class="work__visual -idf">
+          <i class="work__blob -b1"></i><i class="work__blob -b2"></i><i class="work__blob -b3"></i>
           <div class="work__browser">
             <div class="work__chrome"><i></i><i></i><i></i></div>
             <div class="work__viewport">
@@ -68,13 +72,14 @@
         </figure>
       </router-link>
 
-      <router-link class="work__card" :to="{ name: 'case-cdm' }" data-case="Actiris">
+      <router-link class="work__card" :to="{ name: 'case-cdm' }" data-case="Actiris" @mouseenter="onOver($event, 'blue')" @mouseleave="onOut">
         <div class="work__text">
           <p class="t-meta work__sector">Public service · Actiris, Brussels</p>
           <h3 class="t-card work__title">A team new to design now builds and runs its own guidance service, online and on site.</h3>
           <p class="t-body work__role">I brought design methods into Actiris and coached the team until they could run the service alone.</p>
         </div>
-        <figure class="work__visual" style="background-image: url(/statics/home/work-cdm-bg.jpg)">
+        <figure class="work__visual -cdm">
+          <i class="work__blob -b1"></i><i class="work__blob -b2"></i><i class="work__blob -b3"></i>
           <div class="work__tile">
             <img class="work__tiles" src="/statics/home/work-cdm-screens.png" alt="Cité des Métiers screens" loading="lazy">
           </div>
@@ -88,6 +93,7 @@
 <script>
 import OnRequest from '../badges/on-request.vue'
 import track from '../../utils/track'
+import Events from '../../utils/events'
 
 export default {
   name: 'HomeWork',
@@ -98,6 +104,14 @@ export default {
   },
 
   methods: {
+    onOver(event, hue){
+      Events.$emit('cursor.enter', event.currentTarget, hue)
+    },
+
+    onOut(){
+      Events.$emit('cursor.leave')
+    },
+
     onCaseClick(event){
       const link = event.target.closest('a.work__card')
       if (!link) return
@@ -123,13 +137,27 @@ export default {
     background: var(--g-white);
     border-radius: var(--g-radius);
     overflow: hidden;
+    position: relative;
     outline: none;
-    transition: box-shadow .4s ease, transform .4s ease;
+    transform: translateZ(0);
+    transition: transform .6s var(--ease-out);
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      box-shadow: 0 24px 60px rgba(18, 21, 18, .12);
+      opacity: 0;
+      transition: opacity .6s var(--ease-out);
+      pointer-events: none;
+    }
 
     &:hover,
     &:focus-visible {
-      box-shadow: 0 18px 50px rgba(0, 0, 0, .08);
-      transform: translateY(-2px);
+      transform: translate3d(0, -4px, 0);
+
+      &::after { opacity: 1; }
     }
 
     &.-wide {
@@ -148,7 +176,12 @@ export default {
   }
 
   &__sector { color: var(--g-green); }
-  &__title { color: var(--g-ink); }
+  &__title {
+    color: var(--g-ink);
+    transition: color .4s ease;
+  }
+
+  &__card:hover &__title { color: var(--g-green); }
   &__role { color: var(--g-muted); }
 
   &__visual {
@@ -166,7 +199,72 @@ export default {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transition: transform 1.2s var(--ease-out);
   }
+
+  &__card:hover &__cover { transform: scale(1.04); }
+
+  // Devices float up a little on hover.
+  &__phone,
+  &__browser,
+  &__tile { transition: transform .8s var(--ease-out); }
+  &__card:hover &__phone,
+  &__card:hover &__browser,
+  &__card:hover &__tile { transform: translate3d(0, -8px, 0); }
+
+  // Live gradient backgrounds: three soft blobs drifting on a 16 s loop (Figma motion).
+  &__visual.-myexperts { background: linear-gradient(170deg, #f7ebcb, #e9b86a); --c1: #f07d4a; --c2: #ffe7b0; --c3: #e8577a; }
+  &__visual.-idf { background: linear-gradient(170deg, #fbe3d3, #ee9a86); --c1: #f6a04d; --c2: #ffd9c9; --c3: #c84fa8; }
+  &__visual.-cdm { background: linear-gradient(170deg, #e3e8fa, #8fa2ec); --c1: #5f74f0; --c2: #e1e8ff; --c3: #b48bf5; }
+
+  &__blob {
+    position: absolute;
+    border-radius: 50%;
+    will-change: transform;
+
+    &.-b1 {
+      left: -35%; top: 25%; width: 110%; aspect-ratio: 1;
+      background: radial-gradient(closest-side, var(--c1), transparent);
+      animation: work-blob-1 16s ease-in-out infinite;
+    }
+
+    &.-b2 {
+      left: 45%; top: -33%; width: 93%; aspect-ratio: 1;
+      background: radial-gradient(closest-side, var(--c2), transparent);
+      animation: work-blob-2 16s ease-in-out infinite;
+    }
+
+    &.-b3 {
+      left: 10%; top: 55%; width: 77%; aspect-ratio: 1;
+      background: radial-gradient(closest-side, var(--c3), transparent);
+      animation: work-blob-3 16s ease-in-out infinite;
+    }
+  }
+
+  // Sayl: the two background marks turn slowly, the logo breathes.
+  &__visual.-sayl { background: linear-gradient(170deg, #0b6e78, #18aeb2); }
+
+  &__mark {
+    position: absolute;
+    opacity: .1;
+    max-width: none;
+    will-change: transform;
+
+    &.-m1 { left: -25%; top: 15%; width: 87%; animation: work-mark-1 16s ease-in-out infinite; }
+    &.-m2 { left: 55%; top: -35%; width: 67%; opacity: .08; animation: work-mark-2 16s ease-in-out infinite; }
+  }
+
+  &__logo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 54%;
+    max-width: 211px;
+    transform: translate(-50%, -50%);
+    animation: work-logo 16s ease-in-out infinite;
+  }
+
+  &__card:hover &__logo { animation-play-state: paused; }
 
   // MyExperts: phone with three screens sliding by
   &__phone {
@@ -252,6 +350,36 @@ export default {
 }
 
 $ease: cubic-bezier(.65, 0, .35, 1);
+
+@keyframes work-blob-1 {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+  50% { transform: translate3d(18%, -12%, 0) scale(1.15) rotate(40deg); }
+}
+
+@keyframes work-blob-2 {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-22%, 16%, 0) scale(.9); }
+}
+
+@keyframes work-blob-3 {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(20%, -18%, 0) scale(1.2); }
+}
+
+@keyframes work-mark-1 {
+  0%, 100% { transform: rotate(0deg) translate3d(0, 0, 0); }
+  50% { transform: rotate(-14deg) translate3d(6%, -4%, 0); }
+}
+
+@keyframes work-mark-2 {
+  0%, 100% { transform: rotate(0deg) translate3d(0, 0, 0); }
+  50% { transform: rotate(18deg) translate3d(-6%, 6%, 0); }
+}
+
+@keyframes work-logo {
+  0%, 40%, 60%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.04); }
+}
 
 @keyframes work-screens {
   0%, 18.75% { transform: translateX(0); animation-timing-function: $ease; }

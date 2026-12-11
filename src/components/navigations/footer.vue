@@ -155,9 +155,12 @@ export default {
     font-weight: 500;
     line-height: 1.5;
     white-space: nowrap;
-    transition: background-color .3s;
+    transition: background-color .4s ease;
 
-    &:hover { background-color: #3a3d3f; }
+    &:hover { background-color: var(--g-green); }
+
+    svg { transition: transform .4s var(--ease-out); }
+    &:hover svg { transform: translate3d(2px, -2px, 0); }
 
     @media (max-width: 419px) {
       svg { display: none; }
@@ -179,9 +182,13 @@ export default {
     border-radius: 9999px;
     border: 1px solid #d5d8d6;
     color: var(--g-ink);
-    transition: border-color .3s;
+    transition: border-color .3s, background-color .3s, color .3s;
 
-    &:hover { border-color: var(--g-ink); }
+    &:hover {
+      border-color: var(--g-ink);
+      background: var(--g-ink);
+      color: #fff;
+    }
 
     @media (min-width: 768px) {
       width: 50px;

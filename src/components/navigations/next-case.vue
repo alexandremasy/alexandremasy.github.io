@@ -6,7 +6,7 @@
       :to="{ name: to }"
       @mouseenter="onMouseOver"
       @mouseleave="onMouseOut">
-      <span class="t-meta-regular next-case__intro">Read the next case →</span>
+      <span class="t-meta-regular next-case__intro">Read the next case <span class="next-case__arrow" aria-hidden="true">→</span></span>
       <span class="t-card next-case__name">{{ name }}</span>
       <span class="t-step next-case__line">{{ line }}</span>
     </router-link>
@@ -56,6 +56,13 @@ export default {
   }
 
   &__intro { color: var(--g-muted); }
+
+  &__arrow {
+    display: inline-block;
+    transition: transform .5s var(--ease-out);
+  }
+
+  &__link:hover &__arrow { transform: translate3d(6px, 0, 0); }
   &__name { color: var(--g-ink); }
 
   &__line {

@@ -62,8 +62,9 @@ export default {
   watch: {
     hueName: {
       immediate: true,
-      handler(value){ 
-        this.animate()
+      handler(){
+        // The colours only change with the route: set them once, the paths transition in CSS.
+        this.$nextTick(this.animate)
       }
     }
   },
@@ -75,8 +76,6 @@ export default {
       }
       this.root.style.setProperty("--logo-bg", `hsl(${this.hueDegree}, 98%, 98%)`);
       this.root.style.setProperty("--logo-accent", this.hueAccent);
-
-      requestAnimationFrame(this.animate);
     },
   },
 

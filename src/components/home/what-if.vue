@@ -59,9 +59,28 @@ export default {
   }
 
   &__question {
+    position: relative;
     padding: 16px 24px 0 0;
     border-top: 1px solid var(--g-line);
     color: var(--g-ink);
+    transition: color .4s ease;
+
+    // A green rule runs along the top on hover.
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: -1px;
+      height: 2px;
+      background: var(--g-green);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform .7s var(--ease-out);
+    }
+
+    &:hover { color: var(--g-green); }
+    &:hover::before { transform: scaleX(1); }
   }
 }
 </style>

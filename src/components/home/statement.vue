@@ -1,10 +1,10 @@
 <template>
-  <header class="statement g-wrap">
+  <header class="statement g-wrap g-motion">
     <div class="statement__headline">
       <p class="t-eyebrow statement__eyebrow">Senior Service and Experience Strategist</p>
       <h1 class="t-display statement__title">
-        The <span class="statement__circled">outside<svg class="statement__circle" viewBox="0 0 381 122" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M11.593 75.9472C-13.8231 14.331 210.686 -12.0759 342.002 11.3969C409.778 26.0675 392.834 102.354 231.866 117.025C104.785 128.761 -13.8231 111.156 3.12098 58.3426C20.065 14.331 189.506 -3.27358 371.654 2.59462" stroke-width="3" stroke-linecap="round" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg></span> view<br>
-        inside the company.
+        <span class="statement__line">The <span class="statement__circled">outside<svg class="statement__circle" viewBox="0 0 381 122" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M11.593 75.9472C-13.8231 14.331 210.686 -12.0759 342.002 11.3969C409.778 26.0675 392.834 102.354 231.866 117.025C104.785 128.761 -13.8231 111.156 3.12098 58.3426C20.065 14.331 189.506 -3.27358 371.654 2.59462" stroke-width="3" stroke-linecap="round" stroke="currentColor" vector-effect="non-scaling-stroke" pathLength="1"/></svg></span> view</span><br>
+        <span class="statement__line">inside the company.</span>
       </h1>
     </div>
 
@@ -25,6 +25,28 @@
   @media (min-width: 768px) {
     padding-top: 72px;
     padding-bottom: 96px;
+  }
+
+  // Entrance: each line rises in turn, then the circle draws itself.
+  &__eyebrow,
+  &__line,
+  &__lead,
+  &__cta {
+    animation: statement-rise 1.1s var(--ease-out) both;
+  }
+
+  &__line { display: inline-block; }
+
+  &__eyebrow { animation-delay: .1s; }
+  &__line:first-child { animation-delay: .2s; }
+  &__line + br + &__line { animation-delay: .32s; }
+  &__lead { animation-delay: .5s; }
+  &__cta { animation-delay: .62s; }
+
+  &__circle path {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: statement-draw 1.3s var(--ease-in-out) .95s forwards;
   }
 
   &__eyebrow { color: var(--g-green); }
@@ -77,5 +99,16 @@
   }
 
   &__cta:hover &__cta-line { width: 44px; }
+  &__cta { transition: color .3s ease; }
+  &__cta:hover { color: var(--g-green); }
+}
+
+@keyframes statement-rise {
+  from { opacity: 0; transform: translate3d(0, 40px, 0); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes statement-draw {
+  to { stroke-dashoffset: 0; }
 }
 </style>

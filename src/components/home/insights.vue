@@ -159,10 +159,10 @@ export default {
     schedule(){
       clearTimeout(this.timer)
       // Restart the progress line from zero, then let it run for one slide.
-      this.progressStyle = { width: '0%', transition: 'none' }
+      this.progressStyle = { transform: 'scaleX(0)', transition: 'none' }
       requestAnimationFrame(() => requestAnimationFrame(() => {
         if (!this.running) return
-        this.progressStyle = { width: '100%', transition: `width ${SLIDE}ms linear` }
+        this.progressStyle = { transform: 'scaleX(1)', transition: `transform ${SLIDE}ms linear` }
       }))
       this.timer = setTimeout(() => this.go((this.active + 1) % this.items.length), SLIDE)
     },
@@ -245,7 +245,7 @@ $ease: cubic-bezier(.22, .61, .36, 1);
     flex-direction: column;
     justify-content: space-between;
     padding: 24px;
-    transition: transform .5s $ease;
+    transition: transform .8s var(--ease-in-out);
 
     @media (min-width: 768px) { padding: 36px 36px 40px; }
 
@@ -262,7 +262,32 @@ $ease: cubic-bezier(.22, .61, .36, 1);
     height: 100%;
   }
 
-  &__photo { object-fit: cover; }
+  &__photo {
+    object-fit: cover;
+    transform: scale(1.08);
+    transition: transform 6s var(--ease-out);
+  }
+
+  .is-active &__photo { transform: scale(1); }
+
+  &__logo,
+  &__context,
+  &__headline {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+    transition: opacity .6s ease, transform .9s var(--ease-out);
+  }
+
+  .is-active &__logo { transition-delay: .25s; }
+  .is-active &__context { transition-delay: .35s; }
+  .is-active &__headline { transition-delay: .45s; }
+
+  .is-active &__logo,
+  .is-active &__context,
+  .is-active &__headline {
+    opacity: 1;
+    transform: none;
+  }
   &__tint { background: linear-gradient(180deg, rgba(0, 110, 74, 0) 0%, rgba(0, 28, 20, .92) 100%); }
 
   &__logo {
@@ -290,7 +315,7 @@ $ease: cubic-bezier(.22, .61, .36, 1);
     justify-content: space-between;
     gap: 32px;
     padding-top: 32px;
-    transition: transform .5s $ease, opacity .5s $ease;
+    transition: transform .8s var(--ease-out), opacity .6s ease;
 
     @media (min-width: 900px) { padding: 0 40px 0 0; }
 
@@ -354,6 +379,8 @@ $ease: cubic-bezier(.22, .61, .36, 1);
 
     &:hover,
     &.is-active { opacity: 1; }
+
+    &:hover .insights__line { background: var(--hue); opacity: .35; }
   }
 
   &__line,
@@ -372,7 +399,10 @@ $ease: cubic-bezier(.22, .61, .36, 1);
 
   &__market:last-child &__line { width: 100%; }
 
-  &__progress { width: 0; }
-  .is-active &__progress { width: 100%; }
+  &__progress {
+    width: 100%;
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
 }
 </style>

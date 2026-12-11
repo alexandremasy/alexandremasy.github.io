@@ -84,9 +84,9 @@ const routes = [
 const router = createRouter({
   history: createWebHistory(),
   routes,
-  scrollBehavior(to, from, savedPosition){
-    window.scrollTo(0, 0);
-    return {x: 0, y: 0}
+  // The page transition in App.vue resets the scroll between the leave and the enter.
+  scrollBehavior(){
+    return false
   }
 });
 
