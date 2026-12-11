@@ -25,7 +25,7 @@
           <div class="item">
             <h2 class="h4 text-light-70">Context</h2>
             <ul class="mt-4">
-              <li class="body3 text-light-60">Consultant</li>
+              <li class="body3 text-light-60">Start-up to scale-up</li>
               <li class="body3 text-light-60 mt-1">8 months</li>
               <li class="body3 text-light-60 mt-1">2019</li>
             </ul>

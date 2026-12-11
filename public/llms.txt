@@ -1,6 +1,6 @@
 # Alexandre Masy
 
-> Product and ecosystem leader. Navigating complexity at the intersection of technology, design and business.
+> Senior Service and Experience Strategist. Twenty years reading markets and turning them into experience strategies that ship, from restaurants to public services to banking.
 
 Alexandre Masy is a creative product strategist with 20+ years across technology, design and business. He shapes products, services and the ecosystems around them in complex, multi-stakeholder environments, turning ambiguous challenges and market shifts into product visions, operating models and roadmaps that organisations can deliver. From Human + AI transformation to hands-on product ownership, he connects strategy with execution.
 
@@ -59,7 +59,7 @@ Key achievements:
 ### International Duty Free — Lagardère Travel Retail Belgium (2019)
 Role: UX Design, Visual Design, Web Design
 Duration: 8 months (February 2019 – October 2019)
-Context: Consultant
+Context: Startup / Scale-up, alongside Sayl
 
 Designed a premium e-commerce experience for the historical duty-free leader in Belgium, present at Brussels Zaventem airport, Brussels-South Charleroi airport, and Brussels South train station. The challenge was to blend a luxury brand aesthetic with the specific constraints of duty-free e-commerce (double pricing, purchase flows tied to flight schedules).
 
