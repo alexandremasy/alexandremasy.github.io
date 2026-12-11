@@ -54,11 +54,7 @@
 
         <div class="flow-xs">
           <h3 class="h3 text-light-80">The brief</h3>
-          <p class="body2 text-light-60  md:pr-col-2">An ambitious one for a small team: <span class="text-teal-60">one ecosystem</span> that would let hospitality businesses</p>
-          <ul>
-            <li class="body2 text-light-60 md:pr-col-2">sell online with a <span class="text-teal-60">premium ordering experience</span>;</li>
-            <li class="body2 text-light-60 md:pr-col-2"><span class="text-teal-60">know each guest and bring them back</span>, whatever the channel they ordered from.</li>
-          </ul>
+          <p class="body2 text-light-60  md:pr-col-2">An ambitious one for a small team: <span class="text-teal-60">one ecosystem</span> that would let hospitality businesses sell online with a <span class="text-teal-60">premium ordering experience</span>, and <span class="text-teal-60">know each guest and bring them back</span>, whatever the channel they ordered from.</p>
         </div>
 
         <div class="flow-xs">
