@@ -1,5 +1,5 @@
 <template>
-  <div class="case-g flow">
+  <div class="case-g -idf flow">
     <!-- Intro -->
     <section class="intro">
       <div class="container-col-2 flow-s">

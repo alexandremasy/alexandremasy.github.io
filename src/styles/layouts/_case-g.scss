@@ -37,24 +37,49 @@
     }
   }
 
-  // The canvas runs down to the middle of the first visual.
+  // The canvas runs down to the middle of the first visual, edge to edge.
   > .intro + figure {
+    position: relative;
+    isolation: isolate;
     margin-top: 0;
-    background: linear-gradient(to bottom, var(--g-canvas) 50%, transparent 50%);
+    background: none;
+
+    &::before {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      top: 0;
+      left: 50%;
+      width: 100vw;
+      height: 50%;
+      transform: translateX(-50%);
+      background: var(--g-canvas);
+    }
   }
 
   ////////////////////////////////////////////////////
   //	Section heads: a gold label over the title
   ////////////////////////////////////////////////////
 
-  h1.h1,
+  // Each case keeps its own colour for its labels.
+  &.-sayl { --case-accent: #{theme('colors.teal.60')}; }
+  &.-idf { --case-accent: #{theme('colors.ground.40')}; }
+  &.-cdm { --case-accent: #{theme('colors.cdm.60')}; }
+  &.-myexperts { --case-accent: #{theme('colors.gold.50')}; }
+  &.-proloans { --case-accent: #{theme('colors.forest.50')}; }
+
+  // Intro title: the home's title size, the case's own colours untouched.
+  h1.h1 {
+    @extend .t-section;
+  }
+
   h2.h1 {
     @extend .t-section;
     color: var(--g-ink);
 
     > div:first-child {
       @extend .t-lead-strong;
-      color: var(--g-gold);
+      color: var(--case-accent);
       margin-bottom: 8px;
     }
 
@@ -71,7 +96,7 @@
   // Small labels: the business wanted, challenges, approach.
   .h3 {
     @extend .t-eyebrow;
-    color: var(--g-gold);
+    color: var(--case-accent);
   }
 
   // Role and context in the intro; "some of the deliverables" further down.

@@ -1,5 +1,5 @@
 <template>
-  <div class="case-g flow proloans">
+  <div class="case-g -proloans flow proloans">
     <!-- Intro -->
     <section class="intro bg-forest-10 pb-12 md:pb-24">
       <div class="container-col-2 flow-s">

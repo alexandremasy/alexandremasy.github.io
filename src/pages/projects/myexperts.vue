@@ -1,5 +1,5 @@
 <template>
-  <div class="case-g flow myexperts">
+  <div class="case-g -myexperts flow myexperts">
     <!-- Intro -->
     <section class="intro bg-ground-10">
       <div class="container-col-2 flow-s">
