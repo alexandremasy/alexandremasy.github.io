@@ -389,7 +389,12 @@ $ease: cubic-bezier(.22, .61, .36, 1);
     @media (min-width: 768px) { padding: 36px 36px 40px; }
 
     &.is-active { transform: translateX(0); }
-    &.is-leaving { transform: translateX(calc(var(--dir) * -100%)); }
+    // Once out of the card, the leaving slide is hidden: at rest only the active slide is drawn.
+    &.is-leaving {
+      transform: translateX(calc(var(--dir) * -100%));
+      visibility: hidden;
+      transition: transform .75s var(--ease-out), visibility 0s .75s;
+    }
     &.is-waiting { transform: translateX(calc(var(--dir) * 100%)); transition: none; visibility: hidden; }
   }
 
