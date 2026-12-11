@@ -455,8 +455,8 @@ $ease: cubic-bezier(.22, .61, .36, 1);
     @media (min-width: 900px) { padding: 0 40px 0 0; }
 
     &.is-active { opacity: 1; transform: translateX(0); }
-    &.is-leaving { opacity: 0; transform: translateX(-40px); }
-    &.is-waiting { opacity: 0; transform: translateX(240px); transition: none; }
+    &.is-leaving { opacity: 0; transform: translateX(calc(var(--dir, 1) * -40px)); }
+    &.is-waiting { opacity: 0; transform: translateX(calc(var(--dir, 1) * 240px)); transition: none; }
   }
 
   &__impacts {
