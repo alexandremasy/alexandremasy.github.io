@@ -389,7 +389,7 @@ $ease: cubic-bezier(.22, .61, .36, 1);
 
     &.is-active { transform: translateX(0); }
     &.is-leaving { transform: translateX(calc(var(--dir) * -100%)); }
-    &.is-waiting { transform: translateX(calc(var(--dir) * 100%)); transition: none; }
+    &.is-waiting { transform: translateX(calc(var(--dir) * 100%)); transition: none; visibility: hidden; }
   }
 
   &__photo,
