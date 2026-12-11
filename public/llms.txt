@@ -17,6 +17,19 @@ He works as a Business Designer at BNP Paribas Fortis until December 2026.
 
 ## Selected Work
 
+### Pro Loans Ecosystem, BNP Paribas Fortis (2025 to 2026)
+Role: Business Designer, Ideation lead
+Context: BNP Paribas Fortis, professional lending
+Case: https://alexandremasy.com/cases/proloans
+
+Professional loans fund the projects of entrepreneurs and companies, and hundreds of people at BNP Paribas Fortis work on producing them, from the advisor to risk, operations and IT. Their tools and rules depended on the type of credit, and data was entered again and again at each handover. Alexandre built the case that launched a transformation programme of the whole chain, then led the work that gave it one target picture.
+
+Key achievements:
+- Led the ideation that gave the programme one target picture, and handed leadership a phased roadmap with the first release ready to start
+- Competing project requests gave way to one product direction, kept on track by a governance body that arbitrates priorities
+- Delivery now builds on one data model and one experience for clients and employees, and time-to-credit drops with every release
+- The model is now being extended across the BNP Paribas Group
+
 ### MyExperts, BNP Paribas Fortis (2022 to 2023)
 Role: Concept Designer, Service Designer
 Context: External consultant (Movify) at BNP Paribas Fortis, CCE-I Concept & UX
