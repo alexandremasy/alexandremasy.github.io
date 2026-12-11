@@ -2,15 +2,7 @@
   <section class="work g-wrap g-motion" aria-label="Work">
     <div class="work__grid g-cols" @click="onCaseClick">
 
-      <!-- Business lending: shared on request, no link -->
-      <article
-        class="work__card -wide"
-        tabindex="0"
-        @mouseenter="revealed = true; onOver($event, 'forest')"
-        @mouseleave="revealed = false; onOut()"
-        @focusin="revealed = true"
-        @focusout="revealed = false"
-        @click="revealed = true">
+      <router-link class="work__card -wide" :to="{ name: 'case-proloans' }" data-case="Pro Loans Ecosystem" @mouseenter="onOver($event, 'forest')" @mouseleave="onOut">
         <div class="work__text">
           <p class="t-meta work__sector">Banking · BNP Paribas Fortis</p>
           <h3 class="t-card work__title">Business loans are being rebuilt with AI as one experience for clients and advisors, with time to credit dropping at every release until 2030.</h3>
