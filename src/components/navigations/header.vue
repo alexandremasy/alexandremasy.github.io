@@ -56,6 +56,11 @@ export default {
       this.atTop = window.scrollY <= 0
     },
 
+    // Already home: the logo glides back to the top (other pages reset the scroll on entering).
+    onLogo(){
+      if (this.$route.name === 'home') Events.$emit('scroll.top')
+    },
+
     onMouseOver(event){
       Events.$emit('cursor.enter', event.target)
     },
