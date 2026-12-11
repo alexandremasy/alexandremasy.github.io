@@ -5,26 +5,29 @@
       <div class="container-col-2 flow-s">
         <h1 class="h1 text-light-90">
           <div>International Duty Free</div>
-          <div class="text-ground-40">Lagardere Travel Retail Belgium</div>
+          <div class="text-ground-40">Lagardère Travel Retail Belgium</div>
         </h1>
 
-        <p class="body1 text-light-60">Historical travel retail leader in Belgium and second oldest duty-free operator in the world, Lagardère Travel Retail Belgium, was at the origin of the first Duty-Free boutiques of Brussels Zaventem and Brussels-South Charleroi airports and is also present in Brussels South train station.</p>
+        <div class="body1 text-light-60 md:pr-col-2 flow-xs">
+          <p>Lagardère Travel Retail Belgium is the <span class="text-ground-40">second oldest duty free operator in the world</span>. It opened the first duty free shops at Brussels Airport and Brussels South Charleroi Airport, and runs a shop at Brussels-South station.</p>
+          <p>It wanted travellers <span class="text-ground-40">to shop before the trip</span>. I designed the e-shop that lets them do it, <span class="text-ground-40">aligned the operator, the airports and the brands on it</span>, and followed it through to delivery.</p>
+        </div>
 
         <div class="flex flex-column md:flex-row md:gap-28">
           <div class="item">
-            <h2 class="h4 text-light-70">Services</h2>
+            <h2 class="h4 text-light-70">Role</h2>
             <ul class="mt-4">
-              <li class="body3 text-light-60">User Experience Design</li>
-              <li class="body3 text-light-60 mt-1">Visual Design</li>
-              <li class="body3 text-light-60 mt-1">Web Design</li>
+              <li class="body3 text-light-60">User experience design</li>
+              <li class="body3 text-light-60 mt-1">Visual design</li>
+              <li class="body3 text-light-60 mt-1">Web design</li>
             </ul>
           </div>
           <div class="item">
             <h2 class="h4 text-light-70">Context</h2>
             <ul class="mt-4">
-              <li class="body3 text-light-60">Startup - Scale Up</li>
+              <li class="body3 text-light-60">Consultant</li>
               <li class="body3 text-light-60 mt-1">8 months</li>
-              <li class="body3 text-light-60 mt-1">02/2019 - 10/2019</li>
+              <li class="body3 text-light-60 mt-1">2019</li>
             </ul>
           </div>
         </div>
@@ -35,7 +38,7 @@
     <media-image 
       animated
       container-classes="bg-ground-30"
-      legend='A special home for a dutty free e-shop'
+      legend='The home of the duty free e-shop'
       src="/statics/projects/idf/idf-home.jpg"
       />
 
@@ -43,29 +46,28 @@
     <section>
       <div class="container-col-2 flow">
         <h2 class="h1 text-light-90 flow-xs2">
-          <div class="text-light-50">Create room for a luxary experience</div>
-          <div>In a fast user journey </div>
+          <div class="text-light-50">Shaping the e-shop</div>
+          <div>Room for luxury, in a fast journey.</div>
         </h2>
 
         <div class="flow-xs">
-          <h3 class="h3 text-light-80">Challenges</h3>
-          <p class="body2 text-light-60 md:pr-col-2">What if you could <span class="text-ground-40">plan ahead of your trip your purchase in a dutty free</span> and have the items ready when you are in the airport? Or when you land back home after your holliday? </p>
-          <p class="body2 text-light-60 md:pr-col-2">As a concept, dutty free is at the confluence of many luxury branding with some special tax regulation. What a cocktail to mix in an online e-shop! </p>
-          <p class="body2 text-light-60 md:pr-col-2">In this project I had multiple aspects to take into consideration:</p>
+          <h3 class="h3 text-light-80">The brief</h3>
+          <p class="body2 text-light-60 md:pr-col-2">What if travellers could <span class="text-ground-40">buy their duty free before the trip</span>, and find it ready at the airport? Or waiting for them when they land back home?</p>
+          <p class="body2 text-light-60 md:pr-col-2">Duty free sits where <span class="text-ground-40">luxury brands meet special tax rules</span>. Bringing both into one e-shop meant taking care of three things:</p>
           <ul class="list-disc list-inside">
-            <li class="body2 text-light-60"><span class="text-ground-40">Create a consistent online shopping experience</span> (web, mobile, kiosk) with a very wide range of products and categories;</li>
-            <li class="body2 text-light-60"><span class="text-ground-40">Incorporate the specificities of a dutty free e-commerce</span> like double pricing or specific purchase flows;</li>
-            <li class="body2 text-light-60"><span class="text-ground-40">Provide a very premium esthetic and customer experience;</span></li>
+            <li class="body2 text-light-60"><span class="text-ground-40">one consistent shopping experience</span> on web, mobile and kiosk, across a very wide range of products and categories;</li>
+            <li class="body2 text-light-60"><span class="text-ground-40">what makes duty free different online</span>, like double pricing and its own purchase flows;</li>
+            <li class="body2 text-light-60"><span class="text-ground-40">a premium look and feel</span>, worthy of the brands on the shelves.</li>
           </ul>
         </div>
 
         <div class="flow-xs">
-          <h3 class="h3 text-light-80">Approach</h3>
+          <h3 class="h3 text-light-80">The approach</h3>
           <div class="flow-xs">
-            <p class="body2 text-light-60 md:pr-col-2">I decided to <span class="text-ground-40">embrace the beautiful material the fashion industry provides</span> to offer a contrast between brand appeal and product display. Combining that with a <span class="text-ground-40">dark and light</span> pattern throughout the e-shop <span class="text-ground-40">makes the products stand out.</span> The navigation is shared between Zara’s alike menu and categories cards to ease the flow from one side to the other. </p>
-            <p class="body2 text-light-60 md:pr-col-2">By providing first a set of <span class="text-ground-40">wireframes and UI intent</span> (demo of one webpage) I was quickly able to get feedback and then <span class="text-ground-40">approval from all the stakeholders</span> (Lagadère, Airports, Brands). I then move on the do the proper design of the overall website. </p>
-            <p class="body2 text-light-60 md:pr-col-2">I worked closely with the development team to ensure <span class="text-ground-40">accurate execution from start to finish.</span></p>
-            <p class="body2 text-light-60 md:pr-col-2">It results in a highly graphical <span class="text-ground-40">e-shop still praised by travellers today.</span> The very selective brand <span class="text-ground-40">Dior has approved this e-shop</span> as one of few allowed to resell it’s products!</p>
+            <p class="body2 text-light-60 md:pr-col-2">I let <span class="text-ground-40">the brands’ own imagery carry the e-shop</span>, set against a calm product display. <span class="text-ground-40">Dark and light sections alternate</span>, so the products stand out. The navigation pairs a fashion-style menu, in the spirit of Zara, with category cards, to move easily from browsing to buying.</p>
+            <p class="body2 text-light-60 md:pr-col-2">I started with <span class="text-ground-40">wireframes and one fully designed page</span> to show the intent. That was enough to gather feedback and <span class="text-ground-40">get the operator, the airports and the brands on board</span>, before designing the whole site.</p>
+            <p class="body2 text-light-60 md:pr-col-2">I then worked closely with the developers, so <span class="text-ground-40">what went live matched what was designed</span>.</p>
+            <p class="body2 text-light-60 md:pr-col-2">The result is a highly visual e-shop that <span class="text-ground-40">travellers praised</span>. Dior, a very selective brand, <span class="text-ground-40">approved it as one of the few online shops allowed to sell its products</span>.</p>
           </div>
         </div>
       </div>
@@ -75,12 +77,13 @@
     <section class="border-solid border-t border-light-10 pt-10">
       <div class="container-col-2 flow">
         <h2 class="h1 text-light-90 flow-xs2">
-          <div>Evolve the brand language</div>
+          <div class="text-light-50">Evolving the brand language</div>
+          <div>A warmer, more human brand.</div>
         </h2>
 
         <div class="flow-xs">
-          <p class="body2 text-light-60 md:pr-col-2">The branding material given by the client was very scarce. With only a logo and a set of colours - black &amp; white &amp; a navy blue - no typography and just a simple presentation website, almost no branding direction were given.</p>
-          <p class="body2 text-light-60 md:pr-col-2">The blue used in the logo being too vibrant and connoted, I search for a new colour. I used a tone skin colour and vibrant black &amp; white contrast to stay true to the brand attributes while bringing a more human touch. I set out to one well-balanced serif typography, Lora, for the heading while remaining more generic for the body font with the default os font.</p>
+          <p class="body2 text-light-60 md:pr-col-2">The brand came with <span class="text-ground-40">very little to work with</span>: a logo, three colours (black, white and a navy blue), no typeface, and a simple presentation website.</p>
+          <p class="body2 text-light-60 md:pr-col-2">The blue of the logo was too vibrant and too strongly connoted, so I looked for a new colour: <span class="text-ground-40">a skin tone, set against a sharp black and white contrast</span>. It stays true to the brand, with a more human touch. For headings, I chose <span class="text-ground-40">Lora, a well-balanced serif</span>; the body uses each device’s own system font.</p>
         </div>
 
         <div class="flex flex-column md:flex-row gap-4">
@@ -116,8 +119,8 @@
     <section class="border-solid border-t border-light-10 pt-10">
       <div class="container-col-2 flow">
         <h2 class="h1 text-light-90 flow-xs2">
-          <div class="text-light-50">From low to high</div>
-          <div>And finally, the emotion burst.</div>
+          <div class="text-light-50">From wireframe to final design</div>
+          <div>Then the brands could shine.</div>
         </h2>
 
         <div class="flex flex-column md:flex-row gap-4">
@@ -142,14 +145,14 @@
         <div class="flex flex-column md:flex-row gap-4">
           <media-image 
             class="grow rounded w-1/2"
-            legend="Big product card that make branding shine"
+            legend="Large product cards that let each brand shine"
             spread="full"
             src="/statics/projects/idf/idf-cards.png"
             />
           
           <media-image 
             class="grow rounded w-1/2"
-            legend="Taxation inside and outside Europe"
+            legend="Prices inside and outside Europe"
             spread="full"
             src="/statics/projects/idf/idf-products.png"
             />

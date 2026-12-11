@@ -5,18 +5,21 @@
       <div class="container-col-2 flow-s">
         <h1 class="h1 text-light-90">
           <div>A digital home for</div>
-          <div class="text-cdm-60">La Cité des Métiers of Brussels</div>
+          <div class="text-cdm-60">La Cité des Métiers, Brussels</div>
         </h1>
 
-        <p class="body1 text-light-60  md:pr-col-2">The project was initiated by Actiris as an answer to the need for a place to give guidance to all, no matter your professional situation, age, status, level of qualification. I help create a digital home for all.</p>
+        <div class="body1 text-light-60 md:pr-col-2 flow-xs">
+          <p>Actiris, the Brussels employment service, created La Cité des Métiers as <span class="text-cdm-60">a place where anyone can get career guidance</span>, whatever their situation, age, status or qualifications.</p>
+          <p>I joined Actiris as an external consultant to <span class="text-cdm-60">design its digital home, online and on site</span>, and to <span class="text-cdm-60">bring the team along until they could run it themselves</span>.</p>
+        </div>
 
         <div class="flex flex-column md:flex-row gap-2 md:gap-28">
           <div class="item">
             <h2 class="h4 text-light-70">Role</h2>
             <ul class="mt-4 flow-xs2">
-              <li class="body3 text-light-60">User Experience Design</li>
-              <li class="body3 text-light-60 mt-1">Visual Design</li>
-              <li class="body3 text-light-60 mt-1">Web Design</li>
+              <li class="body3 text-light-60">User experience design</li>
+              <li class="body3 text-light-60 mt-1">Visual design</li>
+              <li class="body3 text-light-60 mt-1">Web design</li>
             </ul>
           </div>
           <div class="item">
@@ -24,7 +27,7 @@
             <ul class="mt-4 flow-xs2">
               <li class="body3 text-light-60">Consultant</li>
               <li class="body3 text-light-60 mt-1">8 months</li>
-              <li class="body3 text-light-60 mt-1">10/2017 - 05/2018</li>
+              <li class="body3 text-light-60 mt-1">2017 - 2018</li>
             </ul>
           </div>
         </div>
@@ -42,23 +45,23 @@
     <section>
       <div class="container-col-2 flow">
         <h2 class="h1 text-light-90 flow-xs2">
-          <div>Acknowledging <em>savoir-faire</em></div>
-          <div class="text-light-50">Welcome everyone as one</div>
+          <div class="text-light-50">Bringing design into Actiris</div>
+          <div>A service for everyone, built with the team who runs it.</div>
         </h2>
 
         <div class="flow-xs">
-          <h3 class="h3 text-light-80">Challenges</h3>
-          <p class="body2 text-light-60  md:pr-col-2">As part of an <span class="text-cdm-60">external consultant</span> team included in the existing Actiris workforce, the first objective was to help <span class="text-cdm-60">everyone get on board</span>, from management to the developer team, with <span class="text-cdm-60">the design methodology (discover, explore, test, listen).</span></p>
-          <p class="body2 text-light-60  md:pr-col-2">The second task was <span class="text-cdm-60">creating the digital experience</span> needed for La cité des métiers. I had to team up with a UX Architect and a brand designer.</p>
-          <p class="body2 text-light-60  md:pr-col-2">Lastly, I was requested to <span class="text-cdm-60">include the design and development team</span> alongside the process to let them grow experience.</p>
+          <h3 class="h3 text-light-80">The brief</h3>
+          <p class="body2 text-light-60  md:pr-col-2">I was part of a team of external consultants working inside Actiris. The first goal was to <span class="text-cdm-60">get everyone on board with the design method</span>, from management to the developers: discover, explore, test, listen.</p>
+          <p class="body2 text-light-60  md:pr-col-2">The second was to <span class="text-cdm-60">design the digital experience of La Cité des Métiers</span>, with a UX architect and a brand designer.</p>
+          <p class="body2 text-light-60  md:pr-col-2">The third was to <span class="text-cdm-60">bring Actiris’ own design and development team into the process</span>, so they would gain the experience to carry it on.</p>
         </div>
 
         <div class="flow-xs">
-          <div class="h3 text-light-80">Approach</div>
+          <div class="h3 text-light-80">The approach</div>
           <div class="flow-xs">
-            <p class="body2 text-light-60 md:pr-col-2">With the help of some colleagues, <span class="text-cdm-60">we organised multiple workshops</span> to help the Actiris team understand the in and out of the design methodology. We started with some theory and quickly moved on with the real-world example of our previous experiences. The closer we get to their use case, the more east it was for them to get on board with the idea and the added value of the methodology.</p>
-            <p class="body2 text-light-60 md:pr-col-2">With the UX Architect, we conducted multiple ideation meetings. Leveraging the insight gathered, <span class="text-cdm-60">I created an online and in-situ digital experience</span> (with some kiosks). I started with a lo-fi wireframe to gradually increase the complexity, finally reaching the mobile and desktop final design. I worked closely with the brand designer <span class="text-cdm-60">to connect the digital and physical experience.</span></p>
-            <p class="body2 text-light-60 md:pr-col-2">As the project unfold, <span class="text-cdm-60">I coached the Actiris team on the new design practices and mindset, allowing them to produce and maintain the project over time.</span></p>
+            <p class="body2 text-light-60 md:pr-col-2">With a few colleagues, <span class="text-cdm-60">we ran workshops</span> to show the Actiris team how the method works. A little theory first, then real examples from our past projects. <span class="text-cdm-60">The closer the examples came to their own case</span>, the faster the team saw what the method could bring.</p>
+            <p class="body2 text-light-60 md:pr-col-2">With the UX architect, I ran ideation sessions. From what they surfaced, <span class="text-cdm-60">I designed the experience online and on site, kiosks included</span>: lo-fi wireframes first, then step by step to the final mobile and desktop design. With the brand designer, I made sure <span class="text-cdm-60">the digital and the physical felt like one place</span>.</p>
+            <p class="body2 text-light-60 md:pr-col-2">As the project went on, <span class="text-cdm-60">I coached the Actiris team in the new practices and mindset</span>, until they could build and maintain the service themselves.</p>
           </div>
         </div>
       </div>
@@ -69,8 +72,8 @@
     <section>
       <div class="container-col-2 flow-xs">
         <h2 class="h1 text-light-90 flow-xs2">
-          <div>Include the branding</div>
-          <div class="text-light-50">Create link between worlds</div>
+          <div class="text-light-50">Bringing the brand in</div>
+          <div>One identity, online and on site.</div>
         </h2>
 
         <div>
@@ -89,13 +92,13 @@
                 src="/statics/projects/cdm/cdm-illustration.svg"
                 />
             </div>
-            <div class="body4 text-light-40 text-center">Connect iconography to the branding with tick strokes and the dot accent</div>
+            <div class="body4 text-light-40 text-center">Icons tied to the brand, with thick strokes and the dot accent</div>
           </div>
 
           <media-image 
             class="grow"
             container-classes="bg-light-00"
-            legend="A small design system to build upon"
+            legend="A small design system to build on"
             spread="full"
             src="/statics/projects/cdm/cdm-dsm.png"
             />
@@ -103,7 +106,7 @@
           <media-image 
             class="grow"
             container-classes="bg-light-00"
-            legend="Give a human touch with all it’s diversity"
+            legend="A human touch, in all its diversity"
             spread="full"
             src="/statics/projects/cdm/cdm-photo.png"
             />
@@ -114,7 +117,8 @@
     <section class="border-solid border-t border-light-10 py-8 md:py-20">
       <div class="container-col-2 flow-xs">
         <h2 class="h1 text-light-90 flow-xs2">
-          <div>Create the story</div>
+          <div class="text-light-50">Telling the story</div>
+          <div>From the first wireframe to the final screens.</div>
         </h2>
 
         <div class="flex flex-column md:flex-row gap-4">
