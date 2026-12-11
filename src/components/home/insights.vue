@@ -6,14 +6,13 @@
         <h2 id="insights-title" class="t-section insights__title">What changed once the market was read.</h2>
       </header>
 
-      <div class="insights__slides g-cols">
+      <div class="insights__slides g-cols" :style="{ '--dir': dir }">
         <!-- Card: photo, client, the claim -->
         <!-- Swipe or drag the card to move between markets -->
         <div
           ref="card"
           class="insights__card"
           :class="{ 'is-dragging': dragging }"
-          :style="{ '--dir': dir }"
           @pointerdown="onDown"
           @pointermove="onMove"
           @pointerup="onUp"
