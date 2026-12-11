@@ -26,9 +26,9 @@
             :class="state(i)"
             :style="slideStyle(i)"
             :aria-hidden="i !== active">
-            <img class="insights__photo" :src="item.photo" alt="" loading="lazy">
+            <img class="insights__photo" :src="item.photo" alt="" loading="lazy" draggable="false">
             <div class="insights__tint"></div>
-            <img class="insights__logo" src="/statics/home/logo-bnppf.svg" alt="BNP Paribas Fortis">
+            <img class="insights__logo" src="/statics/home/logo-bnppf.svg" alt="BNP Paribas Fortis" draggable="false">
             <div class="insights__claim">
               <p class="t-eyebrow insights__context">{{ item.context }}</p>
               <p class="t-headline insights__headline">{{ item.claim }}</p>
@@ -70,7 +70,7 @@
           role="tab"
           :aria-selected="i === active"
           :style="{ '--hue': item.hue }"
-          @click="go(i)">
+          @click="go(i, i < active ? -1 : 1)">
           <span class="insights__line"></span>
           <span class="insights__progress" :style="i === active ? progressStyle : null"></span>
           {{ item.market }}
@@ -90,6 +90,11 @@ export default {
     return {
       active: 0,
       previous: null,
+      dir: 1,
+      dragging: false,
+      dragX: 0,
+      inView: false,
+      hinted: false,
       running: false,
       progressStyle: null,
       items: [
@@ -138,7 +143,10 @@ export default {
 
   mounted(){
     this.observer = new IntersectionObserver(([entry]) => {
-      entry.isIntersecting ? this.start() : this.stop()
+      this.inView = entry.isIntersecting
+      if (!entry.isIntersecting) return this.stop()
+      this.start()
+      this.hint()
     }, { threshold: .3 })
     this.observer.observe(this.$refs.root)
   },
@@ -178,12 +186,115 @@ export default {
       this.timer = setTimeout(() => this.go((this.active + 1) % this.items.length), SLIDE)
     },
 
-    go(i){
+    go(i, dir = 1){
       if (i !== this.active){
+        this.dir = dir
         this.previous = this.active
         this.active = i
       }
       if (this.running) this.schedule()
+    },
+
+    // Position of a slide relative to the active one: -1 before, 0 active, 1 after.
+    rel(i){
+      const n = this.items.length
+      const r = (i - this.active + n) % n
+      return r === n - 1 ? -1 : r
+    },
+
+    // While the finger moves, the slides follow it and the neighbours peek in.
+    slideStyle(i){
+      if (!this.dragging) return null
+      const r = this.rel(i)
+      return {
+        transform: `translate3d(calc(${r * 100}% + ${this.dragX}px), 0, 0)`,
+        transition: 'none',
+        visibility: Math.abs(r) > 1 ? 'hidden' : 'visible'
+      }
+    },
+
+    ////////////////////////////////////////////////////
+    //	Swipe
+    ////////////////////////////////////////////////////
+
+    onDown(event){
+      if (event.pointerType === 'mouse' && event.button !== 0) return
+      cancelAnimationFrame(this.hintFrame)
+      this.pointer = { id: event.pointerId, x: event.clientX, y: event.clientY, t: performance.now(), axis: null }
+      this.width = this.$refs.card.offsetWidth
+    },
+
+    onMove(event){
+      const p = this.pointer
+      if (!p || p.id !== event.pointerId) return
+      const dx = event.clientX - p.x
+      const dy = event.clientY - p.y
+
+      // Decide once whether this gesture is a swipe or a scroll.
+      if (!p.axis) {
+        if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return
+        p.axis = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y'
+        if (p.axis === 'y') { this.pointer = null; return }
+        this.$refs.card.setPointerCapture(event.pointerId)
+        this.stop()
+        this.dragging = true
+      }
+
+      this.dragX = dx
+      p.lastX = event.clientX
+      p.lastT = performance.now()
+      p.vx = (event.clientX - (p.prevX ?? p.x)) / Math.max(1, p.lastT - (p.prevT ?? p.t))
+      p.prevX = event.clientX
+      p.prevT = p.lastT
+    },
+
+    onUp(event){
+      const p = this.pointer
+      this.pointer = null
+      if (!p || !this.dragging) return
+
+      const n = this.items.length
+      const far = Math.abs(this.dragX) > this.width * .18
+      const fast = Math.abs(p.vx || 0) > .45
+      const dir = this.dragX < 0 ? 1 : -1
+
+      this.dragging = false
+      this.dragX = 0
+      if (far || fast) this.go((this.active + dir + n) % n, dir)
+      this.resume()
+    },
+
+    onCancel(){
+      if (!this.dragging) { this.pointer = null; return }
+      this.pointer = null
+      this.dragging = false
+      this.dragX = 0
+      this.resume()
+    },
+
+    resume(){
+      if (this.inView) this.start()
+    },
+
+    // On touch screens, the card nudges once to show the next market waiting behind.
+    hint(){
+      if (this.hinted || !window.matchMedia('(pointer: coarse)').matches) return
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+      this.hinted = true
+      setTimeout(() => {
+        if (this.pointer) return
+        const t0 = performance.now()
+        const D = 1100
+        const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2
+        const step = now => {
+          const t = Math.min(1, (now - t0) / D)
+          // Out to the left, then back: a sine over one ease.
+          this.dragging = t < 1
+          this.dragX = t < 1 ? -56 * Math.sin(Math.PI * ease(t)) : 0
+          if (t < 1) this.hintFrame = requestAnimationFrame(step)
+        }
+        this.hintFrame = requestAnimationFrame(step)
+      }, 900)
     }
   }
 }
