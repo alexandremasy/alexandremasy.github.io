@@ -73,6 +73,12 @@
     @extend .t-section;
   }
 
+  // Titles keep to the text column, like the paragraphs under them.
+  h1.h1,
+  h2.h1 {
+    max-width: 806px;
+  }
+
   h2.h1 {
     @extend .t-section;
     color: var(--g-ink);
