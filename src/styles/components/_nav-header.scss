@@ -1,14 +1,26 @@
-@layer components{ 
+@layer components{
   .nav-header {
     @apply sticky;
     @apply z-50;
     @apply top-0;
-    // Same colour as the canvas behind the page: invisible at the top, a soft fade once content passes under it.
-    background: linear-gradient(180deg, #f4f3ee 0%, rgba(244, 243, 238, 0) 100%);
     @apply py-2;
-  
+
     @screen md {
       @apply py-8;
+    }
+
+    // Content softens as it passes under the logo. No colour of its own,
+    // so nothing shows on any section, at the top or during a transition.
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      -webkit-mask-image: linear-gradient(180deg, #000 30%, transparent 100%);
+      mask-image: linear-gradient(180deg, #000 30%, transparent 100%);
     }
   }
 }
