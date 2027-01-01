@@ -27,19 +27,24 @@ export default {
     return { progress: 0 }
   },
 
-  // The figures count up the first time they are on screen: at once on desktop, after a scroll on mobile.
+  // The box rises first (see utils/reveal.js), then the figures count up.
+  // With reduced motion nothing is revealed, so the final figures show at once.
   mounted(){
-    this.observer = new IntersectionObserver(entries => {
-      if (!entries.some(e => e.isIntersecting)) return
-      this.observer.disconnect()
-      this.stopCount = countUp(progress => { this.progress = progress }, { delay: 300 })
-    }, { threshold: .2 })
-    this.observer.observe(this.$refs.root)
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      this.progress = 1
+      return
+    }
+    this.$refs.root.addEventListener('reveal', this.count, { once: true })
   },
 
   beforeUnmount(){
-    this.observer.disconnect()
     this.stopCount && this.stopCount()
+  },
+
+  methods: {
+    count(event){
+      this.stopCount = countUp(progress => { this.progress = progress }, { delay: event.detail.delay * 1000 + 250 })
+    }
   }
 }
 </script>
