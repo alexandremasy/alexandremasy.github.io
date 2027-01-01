@@ -110,7 +110,7 @@ export default {
     padding: 12px 32px 20px;
 
     &:first-child { padding-top: 24px; padding-bottom: 16px; }
-    & + & { border-top: 1px solid var(--g-line); }
+    & + & { border-top: 1px solid var(--g-canvas); }
   }
 
   &__number {
