@@ -31,6 +31,9 @@
             </ul>
           </div>
         </div>
+        </div>
+
+        <case-figures :items="figures" />
       </div>
     </section>
 
@@ -251,6 +254,7 @@
 </template>
 
 <script>
+import CaseFigures from '../../components/cases/figures.vue'
 import NextCase from '../../components/navigations/next-case.vue'
 import MarqueeText from 'vue-marquee-text-component'
 import Events from '../../utils/events'
@@ -265,11 +269,20 @@ const WALL_ROWS = 9
 
 export default {
   components: {
+    CaseFigures,
     NextCase,
     MarqueeText
   },
 
   computed: {
+    figures(){
+      return [
+        { prefix: '€', value: 68, unit: 'B', label: 'in loans that help businesses keep the Belgian economy running' },
+        { value: 87, unit: 'k', label: 'companies served every year, from family businesses to large groups' },
+        { value: 64, label: 'countries in the Group, where the model now starts to travel' }
+      ]
+    },
+
     // Each row repeats its six tiles three times, so a 2400px slide loops without a seam.
     wallRows(){
       return Array.from({ length: WALL_ROWS }, (_, r) => {
