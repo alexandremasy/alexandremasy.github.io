@@ -1,6 +1,7 @@
 <template>
   <div class="case-figures" ref="root">
-    <p class="case-figures__tag t-meta">
+    <svg class="case-figures__ground" aria-hidden="true"><path :d="ground" /></svg>
+    <p class="case-figures__tag t-meta" ref="tag">
       The scale of this case
       <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true"><path d="M3 4H10V12.5M6.5 9L10 12.5L13.5 9" stroke="currentColor" stroke-width="1.75"/></svg>
     </p>
