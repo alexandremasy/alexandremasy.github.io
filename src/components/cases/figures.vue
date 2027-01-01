@@ -140,7 +140,7 @@ export default {
     }
 
     &__item:first-child { padding-left: 32px; }
-    &__item + &__item { border-top: 0; border-left: 1px solid var(--g-line); }
+    &__item + &__item { border-top: 0; border-left: 1px solid var(--g-canvas); }
   }
 }
 </style>
