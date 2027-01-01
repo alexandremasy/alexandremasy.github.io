@@ -20,6 +20,9 @@
   --g-accent: #a8d3c0;
   --g-beige: #c9b99a;
 
+  // Figma style "shadow/float", as a filter so it follows the shape.
+  --g-float: drop-shadow(0 1px 3px rgba(19, 20, 21, .04)) drop-shadow(0 4px 12px rgba(19, 20, 21, .07));
+
   --g-gutter: 20px;
   --g-gap: 16px;
   --g-radius: 6px;
