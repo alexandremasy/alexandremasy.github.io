@@ -50,6 +50,10 @@
     }
   }
 
+  &.-proloans > .intro {
+    @media (min-width: 1200px) { padding-bottom: 24px; }
+  }
+
   // The canvas runs down to the middle of the first visual, edge to edge.
   > .intro + figure {
     position: relative;
