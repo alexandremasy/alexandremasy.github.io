@@ -216,6 +216,8 @@
           <div>One picture, now in delivery.</div>
         </h2>
 
+        <case-figures :items="figures" plain />
+
         <div class="body2 text-light-60 md:pr-col-2 flow-xs">
           <p>At the end of the ideation, I handed leadership <span class="text-forest-50">a phased roadmap built on the servicing model</span>, with the first release ready to start. From there, delivery took over, and my part ended.</p>
           <p><span class="text-forest-50">Competing project requests gave way to one product direction</span>, kept on track by a governance body that arbitrates priorities against the guiding principles. Delivery now builds on one data model and one experience for clients and employees, and time-to-credit drops with every release.</p>
