@@ -37,7 +37,7 @@ export default {
       progress: 1,
       figures: [
         { value: new Date().getFullYear() - START_YEAR, unit: '', label: 'years connecting business, design and technology' },
-        { value: 100, unit: '+', label: 'workshops led, all the way up to the C-level' },
+        { value: 100, unit: '+', label: 'workshops led, all the way up to the C-\u2060level' },
         { value: 200, unit: 'k', label: 'user voices behind the decisions in 2026, from in-house interviews to global studies' },
         { value: 30, unit: 'M', label: 'people a year within reach of what I launched, across 7 industries' }
       ]
