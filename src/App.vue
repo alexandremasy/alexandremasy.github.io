@@ -54,7 +54,7 @@ const REVEALED = [
   '.case-g .intro h1', '.case-g .intro .body1 > p', '.case-g .intro .body1 + div', '.case-figures',
   '.case-g > section h2', '.case-g > section p.h1', '.case-g > section .body2 > p',
   '.case-g > section h3', '.case-g > section ul > li', '.case-g > section figure',
-  '.case-g > section .media-grid', '.case-g > figure', '.case-g > section:not(.intro) > div > div > div',
+  '.case-g > section .media-grid', '.case-g > figure', '.case-g > section:not(.intro) > div > div:not(.figures-grid) > div',
   '.next-case'
 ]
 
