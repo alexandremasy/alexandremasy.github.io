@@ -10,6 +10,7 @@ let observer = null
 function show(el){
   el.classList.add('is-in')
   const delay = parseFloat(el.style.getPropertyValue('--d')) || 0
+  el.dispatchEvent(new CustomEvent('reveal', { detail: { delay } }))
   setTimeout(() => {
     el.classList.remove('rv', 'is-in')
     el.style.removeProperty('--d')
