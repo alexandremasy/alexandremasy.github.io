@@ -2,7 +2,7 @@
   <div class="case-g -proloans flow proloans">
     <!-- Intro -->
     <section class="intro bg-forest-10 pb-12 md:pb-24">
-      <div class="container-col-2 intro__grid">
+      <div class="container-col-2 figures-grid">
         <div class="flow-s">
         <h1 class="h1 text-light-90">
           <div class="text-forest-50">Pro Loans Ecosystem</div>
@@ -211,17 +211,21 @@
     <!-- Impact -->
     <section class="bg-forest-10 py-12 md:py-24">
       <div class="container-col-2 flow-s">
+        <div class="figures-grid">
+        <div class="flow-s">
         <h2 class="h1 text-light-90 flow-xs2">
           <div class="text-light-50">Impact</div>
           <div>One picture, now in delivery.</div>
         </h2>
 
-        <case-figures :items="figures" plain />
-
         <div class="body2 text-light-60 md:pr-col-2 flow-xs">
           <p>At the end of the ideation, I handed leadership <span class="text-forest-50">a phased roadmap built on the servicing model</span>, with the first release ready to start. From there, delivery took over, and my part ended.</p>
           <p><span class="text-forest-50">Competing project requests gave way to one product direction</span>, kept on track by a governance body that arbitrates priorities against the guiding principles. Delivery now builds on one data model and one experience for clients and employees, and time-to-credit drops with every release.</p>
           <p>And the model travels: <span class="text-forest-50">it is now being extended across the BNP Paribas Group.</span></p>
+        </div>
+        </div>
+
+        <case-figures :items="figures" />
         </div>
 
         <div class="flow-xs pt-8">
