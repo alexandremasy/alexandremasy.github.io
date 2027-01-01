@@ -26,10 +26,10 @@
 </template>
 
 <script>
+import { countUp } from '../../utils/count-up'
+
 // Same starting year as the copyright line in the footer.
 const START_YEAR = 2006
-const COUNT_DELAY = 620
-const COUNT_DURATION = 1400
 
 export default {
   data(){
@@ -45,20 +45,11 @@ export default {
   },
 
   mounted(){
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-
-    this.progress = 0
-    const start = performance.now() + COUNT_DELAY
-    const tick = now => {
-      const t = Math.min(Math.max((now - start) / COUNT_DURATION, 0), 1)
-      this.progress = 1 - Math.pow(1 - t, 4)
-      if (t < 1) this.frame = requestAnimationFrame(tick)
-    }
-    this.frame = requestAnimationFrame(tick)
+    this.stopCount = countUp(progress => { this.progress = progress }, { delay: 620 })
   },
 
   beforeUnmount(){
-    cancelAnimationFrame(this.frame)
+    this.stopCount()
   }
 }
 </script>
