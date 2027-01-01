@@ -68,7 +68,7 @@ export default {
     padding: 0 8px 0 12px;
     border-radius: 4px;
     background: #14654e;
-    box-shadow: 0 0 0 4px var(--g-canvas), inset 0 1px 3px rgba(0, 0, 0, .28);
+    box-shadow: 0 0 0 4px var(--g-canvas);
     color: var(--g-white);
     text-transform: uppercase;
     white-space: nowrap;
