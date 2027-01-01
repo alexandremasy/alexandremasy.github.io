@@ -18,6 +18,20 @@
 <script>
 import { countUp } from '../../utils/count-up'
 
+const RADIUS = 8
+const MARGIN = 4
+
+// The box with a notch cut in its top edge, around the tag.
+function notchedBox(width, height, tag){
+  const r = RADIUS
+  const left = tag.offsetLeft - MARGIN
+  const right = tag.offsetLeft + tag.offsetWidth + MARGIN
+  const depth = tag.offsetTop + tag.offsetHeight + MARGIN
+  return `M${r} 0H${left}V${depth - r}a${r} ${r} 0 0 0 ${r} ${r}H${right - r}a${r} ${r} 0 0 0 ${r} ${-r}V0`
+    + `H${width - r}a${r} ${r} 0 0 1 ${r} ${r}V${height - r}a${r} ${r} 0 0 1 ${-r} ${r}`
+    + `H${r}a${r} ${r} 0 0 1 ${-r} ${-r}V${r}a${r} ${r} 0 0 1 ${r} ${-r}Z`
+}
+
 export default {
   props: {
     // { prefix, value, unit, label }
@@ -25,20 +39,28 @@ export default {
   },
 
   data(){
-    return { progress: 0 }
+    return { progress: 0, ground: '' }
   },
 
   // The box rises first (see utils/reveal.js), then the figures count up.
   // With reduced motion nothing is revealed, so the final figures show at once.
   mounted(){
+    const { root, tag } = this.$refs
+    const draw = () => { this.ground = notchedBox(root.offsetWidth, root.offsetHeight, tag) }
+    draw()
+    this.resize = new ResizeObserver(draw)
+    this.resize.observe(root)
+    this.resize.observe(tag)
+
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       this.progress = 1
       return
     }
-    this.$refs.root.addEventListener('reveal', this.count, { once: true })
+    root.addEventListener('reveal', this.count, { once: true })
   },
 
   beforeUnmount(){
+    this.resize.disconnect()
     this.stopCount && this.stopCount()
   },
 
@@ -53,11 +75,21 @@ export default {
 <style lang="scss" scoped>
 .case-figures {
   position: relative;
-  border-radius: 8px;
-  background: var(--g-white);
-  box-shadow: 0 1px 3px rgba(19, 20, 21, .04), 0 4px 12px rgba(19, 20, 21, .07);
 
-  // Set into the top edge: the page colour cuts the box around it.
+  // The shape is drawn, so its soft edge follows the notch too.
+  &__ground {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    fill: var(--g-white);
+    filter: drop-shadow(0 1px 3px rgba(19, 20, 21, .04)) drop-shadow(0 4px 12px rgba(19, 20, 21, .07));
+  }
+
+  &__list { position: relative; }
+
+  // Sits in the notch.
   &__tag {
     position: absolute;
     top: -13px;
@@ -69,7 +101,6 @@ export default {
     padding: 0 8px 0 12px;
     border-radius: 4px;
     background: #14654e;
-    box-shadow: 0 0 0 4px var(--g-canvas);
     color: var(--g-white);
     text-transform: uppercase;
     white-space: nowrap;
