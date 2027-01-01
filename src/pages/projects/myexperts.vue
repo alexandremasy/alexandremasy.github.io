@@ -2,34 +2,38 @@
   <div class="case-g -myexperts flow myexperts">
     <!-- Intro -->
     <section class="intro bg-ground-10">
-      <div class="container-col-2 flow-s">
-        <h1 class="h1 text-light-90">
-          <div class="text-gold-50">MyExperts</div>
-          <div>From newsletter to platform.</div>
-        </h1>
+      <div class="container-col-2 figures-grid">
+        <div class="flow-s">
+          <h1 class="h1 text-light-90">
+            <div class="text-gold-50">MyExperts</div>
+            <div>From newsletter to platform.</div>
+          </h1>
 
-        <div class="body1 text-light-60 md:pr-col-2 flow-xs">
-          <p>MyExperts is BNP Paribas Fortis’ <span class="text-gold-50">exclusive content hub for priority, private and wealth clients</span>: economy, investment and wealth planning, explained by internal and external experts.</p>
-          <p>The platform had been <span class="text-gold-50">stalling for a few years</span> when I was <span class="text-gold-50">asked to rethink it</span>. <span class="text-gold-50">I made the case for its hidden value</span>, for a platform where <span class="text-gold-50">clients learn from these experts</span>, and <span class="text-gold-50">advisors bring it into the client conversation</span>.</p>
+          <div class="body1 text-light-60 md:pr-col-2 flow-xs">
+            <p>MyExperts is BNP Paribas Fortis’ <span class="text-gold-50">exclusive content hub for priority, private and wealth clients</span>: economy, investment and wealth planning, explained by internal and external experts.</p>
+            <p>The platform had been <span class="text-gold-50">stalling for a few years</span> when I was <span class="text-gold-50">asked to rethink it</span>. <span class="text-gold-50">I made the case for its hidden value</span>, for a platform where <span class="text-gold-50">clients learn from these experts</span>, and <span class="text-gold-50">advisors bring it into the client conversation</span>.</p>
+          </div>
+
+          <div class="flex flex-column md:flex-row gap-2 md:gap-28">
+            <div class="item">
+              <h2 class="h4 text-light-70">Role</h2>
+              <ul class="mt-4 flow-xs2">
+                <li class="body3 text-light-60">Concept Designer</li>
+                <li class="body3 text-light-60 mt-1">Service Designer</li>
+              </ul>
+            </div>
+            <div class="item">
+              <h2 class="h4 text-light-70">Context</h2>
+              <ul class="mt-4 flow-xs2">
+                <li class="body3 text-light-60">BNP Paribas Fortis</li>
+                <li class="body3 text-light-60 mt-1">CCE-I Concept &amp; UX</li>
+                <li class="body3 text-light-60 mt-1">2022 - 2023</li>
+              </ul>
+            </div>
+          </div>
         </div>
 
-        <div class="flex flex-column md:flex-row gap-2 md:gap-28">
-          <div class="item">
-            <h2 class="h4 text-light-70">Role</h2>
-            <ul class="mt-4 flow-xs2">
-              <li class="body3 text-light-60">Concept Designer</li>
-              <li class="body3 text-light-60 mt-1">Service Designer</li>
-            </ul>
-          </div>
-          <div class="item">
-            <h2 class="h4 text-light-70">Context</h2>
-            <ul class="mt-4 flow-xs2">
-              <li class="body3 text-light-60">BNP Paribas Fortis</li>
-              <li class="body3 text-light-60 mt-1">CCE-I Concept &amp; UX</li>
-              <li class="body3 text-light-60 mt-1">2022 - 2023</li>
-            </ul>
-          </div>
-        </div>
+        <case-figures :items="figures" />
       </div>
     </section>
 
@@ -190,14 +194,20 @@
     <!-- Impact -->
     <section class="bg-ground-10 py-12 md:py-24">
       <div class="container-col-2 flow-s">
-        <h2 class="h1 text-light-90 flow-xs2">
-          <div class="text-light-50">Impact</div>
-          <div>Into the client conversation.</div>
-        </h2>
+        <div class="figures-grid">
+          <div class="flow-s">
+            <h2 class="h1 text-light-90 flow-xs2">
+              <div class="text-light-50">Impact</div>
+              <div>Into the client conversation.</div>
+            </h2>
 
-        <div class="body2 text-light-60 md:pr-col-2 flow-xs">
-          <p>Part of the work went live, and MyExperts <span class="text-gold-50">reached more clients in every segment</span> as the project moved forward.</p>
-          <p>More telling: <span class="text-gold-50">advisors now use it during client contacts</span>, to document a topic and open the conversation. <span class="text-gold-50">The platform finally does what it was built for.</span></p>
+            <div class="body2 text-light-60 md:pr-col-2 flow-xs">
+              <p>Part of the work went live, and MyExperts <span class="text-gold-50">reached more clients in every segment</span> as the project moved forward.</p>
+              <p>More telling: <span class="text-gold-50">advisors now use it during client contacts</span>, to document a topic and open the conversation. <span class="text-gold-50">The platform finally does what it was built for.</span></p>
+            </div>
+          </div>
+
+          <case-figures :items="figures" />
         </div>
 
         <div class="flow-xs pt-8">
@@ -232,17 +242,26 @@
 </template>
 
 <script>
+import CaseFigures from '../../components/cases/figures.vue'
 import NextCase from '../../components/navigations/next-case.vue'
 import MarqueeText from 'vue-marquee-text-component'
 import Events from '../../utils/events'
 
 export default {
   components: {
+    CaseFigures,
     NextCase,
     MarqueeText
   },
 
   computed: {
+    figures(){
+      return [
+        { value: 100, unit: '+', label: 'experts publishing on MyExperts, within every client’s reach' },
+        { value: 105, unit: 'k', label: 'clients at Belgium’s #1 private bank' }
+      ]
+    },
+
     deliverables(){
       return [
         {

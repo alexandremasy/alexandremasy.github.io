@@ -100,7 +100,7 @@ export default {
     height: 26px;
     padding: 0 8px 0 12px;
     border-radius: 4px;
-    background: #14654e;
+    background: var(--case-tag);
     color: var(--g-white);
     text-transform: uppercase;
     white-space: nowrap;
@@ -110,12 +110,12 @@ export default {
     padding: 12px 32px 20px;
 
     &:first-child { padding-top: 24px; padding-bottom: 16px; }
-    & + & { border-top: 1px solid var(--g-canvas); }
+    & + & { border-top: 2px solid var(--g-canvas); }
   }
 
   &__number {
     display: block;
-    color: var(--case-accent);
+    color: var(--case-figure);
     font-family: 'Bitter', serif;
     font-weight: 400;
     font-size: 32px;
@@ -140,7 +140,7 @@ export default {
     }
 
     &__item:first-child { padding-left: 32px; }
-    &__item + &__item { border-top: 0; border-left: 1px solid var(--g-canvas); }
+    &__item + &__item { border-top: 0; border-left: 2px solid var(--g-canvas); }
   }
 }
 </style>

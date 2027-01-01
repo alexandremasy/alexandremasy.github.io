@@ -51,6 +51,9 @@
     }
   }
 
+  // The Impact text is taller than the box here: both start at the title.
+  &.-myexperts > section:not(.intro) .figures-grid { align-items: start; }
+
   &.-proloans > .intro {
     @media (min-width: 1200px) { padding-bottom: 24px; }
   }
@@ -86,6 +89,13 @@
   &.-cdm { --case-accent: #{theme('colors.cdm.60')}; }
   &.-myexperts { --case-accent: #{theme('colors.gold.50')}; }
   &.-proloans { --case-accent: #{theme('colors.forest.50')}; }
+
+  // The scale box: a darker tone where the case colour is too light for text on white.
+  &.-sayl { --case-figure: #0b7f88; --case-tag: #0b7f88; }
+  &.-idf { --case-figure: #b2602a; --case-tag: #b2602a; }
+  &.-cdm { --case-figure: #0a00be; --case-tag: #0a00be; }
+  &.-myexperts { --case-figure: #8a6a2a; --case-tag: #8a6a2a; }
+  &.-proloans { --case-figure: var(--case-accent); --case-tag: #14654e; }
 
   // Intro title: the home's title size, the case's own colours untouched.
   h1.h1 {

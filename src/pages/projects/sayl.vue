@@ -2,36 +2,40 @@
   <div class="case-g -sayl flow">
     <!-- Intro -->
     <section class="intro">
-      <div class="container-col-2 flow-s">
-        <h1 class="h1 text-light-90">
-          <div class="text-teal-60">Sayl</div>
-          <div>Serve better.</div>
-          <div>Sell more.</div>
-        </h1>
+      <div class="container-col-2 figures-grid">
+        <div class="flow-s">
+          <h1 class="h1 text-light-90">
+            <div class="text-teal-60">Sayl</div>
+            <div>Serve better.</div>
+            <div>Sell more.</div>
+          </h1>
 
-        <div class="body1 text-light-60 md:pr-col-2 flow-xs">
-          <p>Sayl is a platform that lets restaurants, bars and shops <span class="text-teal-60">take orders online and in the venue</span>, run their kitchen and <span class="text-teal-60">bring their guests back</span>.</p>
-          <p>I joined the small team behind it as <span class="text-teal-60">its product owner and only designer</span>, and shaped the product for three and a half years, from the first flows to the brand.</p>
+          <div class="body1 text-light-60 md:pr-col-2 flow-xs">
+            <p>Sayl is a platform that lets restaurants, bars and shops <span class="text-teal-60">take orders online and in the venue</span>, run their kitchen and <span class="text-teal-60">bring their guests back</span>.</p>
+            <p>I joined the small team behind it as <span class="text-teal-60">its product owner and only designer</span>, and shaped the product for three and a half years, from the first flows to the brand.</p>
+          </div>
+
+          <div class="flex flex-column md:flex-row gap-2 md:gap-28">
+            <div class="item">
+              <h2 class="h4 text-light-70">Role</h2>
+              <ul class="mt-4 flow-xs2">
+                <li class="body3 text-light-60">Product Owner</li>
+                <li class="body3 text-light-60 mt-1">Product Design</li>
+                <li class="body3 text-light-60 mt-1">Brand Design</li>
+              </ul>
+            </div>
+            <div class="item">
+              <h2 class="h4 text-light-70">Context</h2>
+              <ul class="mt-4 flow-xs2">
+                <li class="body3 text-light-60">Start-up to scale-up</li>
+                <li class="body3 text-light-60 mt-1">42 months</li>
+                <li class="body3 text-light-60 mt-1">2018 - 2021</li>
+              </ul>
+            </div>
+          </div>
         </div>
 
-        <div class="flex flex-column md:flex-row gap-2 md:gap-28">
-          <div class="item">
-            <h2 class="h4 text-light-70">Role</h2>
-            <ul class="mt-4 flow-xs2">
-              <li class="body3 text-light-60">Product Owner</li>
-              <li class="body3 text-light-60 mt-1">Product Design</li>
-              <li class="body3 text-light-60 mt-1">Brand Design</li>
-            </ul>
-          </div>
-          <div class="item">
-            <h2 class="h4 text-light-70">Context</h2>
-            <ul class="mt-4 flow-xs2">
-              <li class="body3 text-light-60">Start-up to scale-up</li>
-              <li class="body3 text-light-60 mt-1">42 months</li>
-              <li class="body3 text-light-60 mt-1">2018 - 2021</li>
-            </ul>
-          </div>
-        </div>
+        <case-figures :items="figures" />
       </div>
     </section>
 
@@ -264,6 +268,7 @@
 </template>
 
 <script>
+import CaseFigures from '../../components/cases/figures.vue'
 import NextCase from '../../components/navigations/next-case.vue'
 import MediaGrid from '../../components/media/grid.vue'
 import MediaImage from '../../components/media/image.vue'
@@ -273,6 +278,7 @@ import Events from '../../utils/events'
 
 export default {
   components: {
+    CaseFigures,
     NextCase,
     MediaGrid,
     MediaImage,
@@ -281,6 +287,13 @@ export default {
   },
 
   computed: {
+    figures(){
+      return [
+        { value: 500, unit: 'k', label: 'orders a year, at the table, for pickup or delivered home' },
+        { value: 100, unit: '+', label: 'restaurants across Europe, many kept open through the lockdowns' }
+      ]
+    },
+
     adminGrid(){
       return [
         [

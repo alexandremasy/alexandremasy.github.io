@@ -2,35 +2,39 @@
   <div class="case-g -idf flow">
     <!-- Intro -->
     <section class="intro">
-      <div class="container-col-2 flow-s">
-        <h1 class="h1 text-light-90">
-          <div>International Duty Free</div>
-          <div class="text-ground-40">Lagardère Travel Retail Belgium</div>
-        </h1>
+      <div class="container-col-2 figures-grid">
+        <div class="flow-s">
+          <h1 class="h1 text-light-90">
+            <div>International Duty Free</div>
+            <div class="text-ground-40">Lagardère Travel Retail Belgium</div>
+          </h1>
 
-        <div class="body1 text-light-60 md:pr-col-2 flow-xs">
-          <p>Lagardère Travel Retail Belgium is the <span class="text-ground-40">second oldest duty free operator in the world</span>. It opened the first duty free shops at Brussels Airport and Brussels South Charleroi Airport, and runs a shop at Brussels-South station.</p>
-          <p>It wanted travellers <span class="text-ground-40">to shop before the trip</span>. I designed the e-shop that lets them do it, <span class="text-ground-40">aligned the operator, the airports and the brands on it</span>, and followed it through to delivery.</p>
+          <div class="body1 text-light-60 md:pr-col-2 flow-xs">
+            <p>Lagardère Travel Retail Belgium is the <span class="text-ground-40">second oldest duty free operator in the world</span>. It opened the first duty free shops at Brussels Airport and Brussels South Charleroi Airport, and runs a shop at Brussels-South station.</p>
+            <p>It wanted travellers <span class="text-ground-40">to shop before the trip</span>. I designed the e-shop that lets them do it, <span class="text-ground-40">aligned the operator, the airports and the brands on it</span>, and followed it through to delivery.</p>
+          </div>
+
+          <div class="flex flex-column md:flex-row gap-2 md:gap-28">
+            <div class="item">
+              <h2 class="h4 text-light-70">Role</h2>
+              <ul class="mt-4">
+                <li class="body3 text-light-60">User experience design</li>
+                <li class="body3 text-light-60 mt-1">Visual design</li>
+                <li class="body3 text-light-60 mt-1">Web design</li>
+              </ul>
+            </div>
+            <div class="item">
+              <h2 class="h4 text-light-70">Context</h2>
+              <ul class="mt-4">
+                <li class="body3 text-light-60">Start-up to scale-up</li>
+                <li class="body3 text-light-60 mt-1">8 months</li>
+                <li class="body3 text-light-60 mt-1">2019</li>
+              </ul>
+            </div>
+          </div>
         </div>
 
-        <div class="flex flex-column md:flex-row md:gap-28">
-          <div class="item">
-            <h2 class="h4 text-light-70">Role</h2>
-            <ul class="mt-4">
-              <li class="body3 text-light-60">User experience design</li>
-              <li class="body3 text-light-60 mt-1">Visual design</li>
-              <li class="body3 text-light-60 mt-1">Web design</li>
-            </ul>
-          </div>
-          <div class="item">
-            <h2 class="h4 text-light-70">Context</h2>
-            <ul class="mt-4">
-              <li class="body3 text-light-60">Start-up to scale-up</li>
-              <li class="body3 text-light-60 mt-1">8 months</li>
-              <li class="body3 text-light-60 mt-1">2019</li>
-            </ul>
-          </div>
-        </div>
+        <case-figures :items="figures" />
       </div>
     </section>
 
@@ -175,14 +179,26 @@
 </template>
 
 <script>
+import CaseFigures from '../../components/cases/figures.vue'
 import NextCase from '../../components/navigations/next-case.vue'
 import MediaImage from '../../components/media/image.vue'
 import Events from '../../utils/events'
 
 export default { 
   components: {
+    CaseFigures,
     NextCase,
     MediaImage
+  },
+
+  computed: {
+    figures(){
+      return [
+        { value: 30, unit: 'M', label: 'travellers a year, who can now shop before the trip' },
+        { prefix: '€', value: 217, unit: 'M', label: 'in yearly sales, in shops and online' },
+        { value: 30, unit: '+', label: 'shops in airports and stations, now joined by an online store' }
+      ]
+    }
   },
 
   methods: {

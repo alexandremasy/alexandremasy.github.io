@@ -2,35 +2,39 @@
   <div class="case-g -cdm flow">
     <!-- Intro -->
     <section class="intro">
-      <div class="container-col-2 flow-s">
-        <h1 class="h1 text-light-90">
-          <div>A digital home for</div>
-          <div class="text-cdm-60">La Cité des Métiers, Brussels</div>
-        </h1>
+      <div class="container-col-2 figures-grid">
+        <div class="flow-s">
+          <h1 class="h1 text-light-90">
+            <div>A digital home for</div>
+            <div class="text-cdm-60">La Cité des Métiers, Brussels</div>
+          </h1>
 
-        <div class="body1 text-light-60 md:pr-col-2 flow-xs">
-          <p>Actiris, the Brussels employment service, created La Cité des Métiers as <span class="text-cdm-60">a place where anyone can get career guidance</span>, whatever their situation, age, status or qualifications.</p>
-          <p>I joined Actiris as an external consultant to <span class="text-cdm-60">design its digital home, online and on site</span>, and to <span class="text-cdm-60">bring the team along until they could run it themselves</span>.</p>
+          <div class="body1 text-light-60 md:pr-col-2 flow-xs">
+            <p>Actiris, the Brussels employment service, created La Cité des Métiers as <span class="text-cdm-60">a place where anyone can get career guidance</span>, whatever their situation, age, status or qualifications.</p>
+            <p>I joined Actiris as an external consultant to <span class="text-cdm-60">design its digital home, online and on site</span>, and to <span class="text-cdm-60">bring the team along until they could run it themselves</span>.</p>
+          </div>
+
+          <div class="flex flex-column md:flex-row gap-2 md:gap-28">
+            <div class="item">
+              <h2 class="h4 text-light-70">Role</h2>
+              <ul class="mt-4 flow-xs2">
+                <li class="body3 text-light-60">User experience design</li>
+                <li class="body3 text-light-60 mt-1">Visual design</li>
+                <li class="body3 text-light-60 mt-1">Web design</li>
+              </ul>
+            </div>
+            <div class="item">
+              <h2 class="h4 text-light-70">Context</h2>
+              <ul class="mt-4 flow-xs2">
+                <li class="body3 text-light-60">Consultant</li>
+                <li class="body3 text-light-60 mt-1">8 months</li>
+                <li class="body3 text-light-60 mt-1">2017 - 2018</li>
+              </ul>
+            </div>
+          </div>
         </div>
 
-        <div class="flex flex-column md:flex-row gap-2 md:gap-28">
-          <div class="item">
-            <h2 class="h4 text-light-70">Role</h2>
-            <ul class="mt-4 flow-xs2">
-              <li class="body3 text-light-60">User experience design</li>
-              <li class="body3 text-light-60 mt-1">Visual design</li>
-              <li class="body3 text-light-60 mt-1">Web design</li>
-            </ul>
-          </div>
-          <div class="item">
-            <h2 class="h4 text-light-70">Context</h2>
-            <ul class="mt-4 flow-xs2">
-              <li class="body3 text-light-60">Consultant</li>
-              <li class="body3 text-light-60 mt-1">8 months</li>
-              <li class="body3 text-light-60 mt-1">2017 - 2018</li>
-            </ul>
-          </div>
-        </div>
+        <case-figures :items="figures" />
       </div>
     </section>
 
@@ -166,14 +170,25 @@
 </template>
 
 <script>
+import CaseFigures from '../../components/cases/figures.vue'
 import NextCase from '../../components/navigations/next-case.vue'
 import MediaImage from '../../components/media/image.vue'
 import Events from '../../utils/events'
 
 export default {
   components: {
+    CaseFigures,
     NextCase,
     MediaImage
+  },
+
+  computed: {
+    figures(){
+      return [
+        { value: 56, unit: 'k', label: 'visitors a year, looking for a job or a new direction' },
+        { value: 9, unit: ' in 10', label: 'visitors left with the answer they came looking for' }
+      ]
+    }
   },
 
   methods: {
