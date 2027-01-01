@@ -20,7 +20,9 @@ import { countUp } from '../../utils/count-up'
 export default {
   props: {
     // { prefix, value, unit, label }
-    items: { type: Array, required: true }
+    items: { type: Array, required: true },
+    // In Impact: the figures alone, in a row, without the box and its tag.
+    plain: { type: Boolean, default: false }
   },
 
   data(){
@@ -52,9 +54,21 @@ export default {
 <style lang="scss" scoped>
 .case-figures {
   position: relative;
-  border-radius: 8px;
-  background: var(--g-white);
-  box-shadow: 0 1px 3px rgba(19, 20, 21, .04), 0 4px 12px rgba(19, 20, 21, .07);
+
+  &.-box {
+    border-radius: 8px;
+    background: var(--g-white);
+    box-shadow: 0 1px 3px rgba(19, 20, 21, .04), 0 4px 12px rgba(19, 20, 21, .07);
+  }
+
+  &.-plain .case-figures__list {
+    display: grid;
+    gap: 16px 32px;
+
+    @media (min-width: 768px) {
+      grid-template-columns: repeat(3, minmax(0, 240px));
+    }
+  }
 
   // Set into the top edge: the page colour cuts the box around it.
   &__tag {
@@ -74,11 +88,11 @@ export default {
     white-space: nowrap;
   }
 
-  &__item {
+  &.-box &__item {
     padding: 12px 32px 20px;
 
     &:first-child { padding-top: 24px; padding-bottom: 16px; }
-    & + & { border-top: 1px solid var(--g-line); }
+    & + .case-figures__item { border-top: 1px solid var(--g-line); }
   }
 
   &__number {
@@ -99,16 +113,15 @@ export default {
 
   // Tablet: one row under the intro.
   @media (min-width: 768px) and (max-width: 1199px) {
-    &__list { display: flex; }
+    &.-box &__list { display: flex; }
 
-    &__item,
-    &__item:first-child {
+    &.-box &__item {
       flex: 1;
       padding: 24px 24px 16px;
-    }
 
-    &__item:first-child { padding-left: 32px; }
-    &__item + &__item { border-top: 0; border-left: 1px solid var(--g-line); }
+      &:first-child { padding: 24px 24px 16px 32px; }
+      & + .case-figures__item { border-top: 0; border-left: 1px solid var(--g-line); }
+    }
   }
 }
 </style>
