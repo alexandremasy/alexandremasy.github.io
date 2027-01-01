@@ -1,7 +1,5 @@
 <template>
-  <header
-    class="nav-header"
-    :style="groundStyle">
+  <header class="nav-header">
     <div class="g-wrap">
       <router-link 
         class="inline-block"
@@ -28,34 +26,11 @@ export default {
 
   data(){
     return {
-      size: 'm',
-      atTop: true
+      size: 'm'
     }
-  },
-
-  computed: {
-    // A page whose first section sits on a colour (route meta `ground`)
-    // carries that colour into the header while the page is at the top.
-    groundStyle(){
-      let ground = this.$route.meta && this.$route.meta.ground
-      return ground && this.atTop ? { background: ground } : null
-    }
-  },
-
-  mounted(){
-    this.onScroll()
-    window.addEventListener('scroll', this.onScroll, { passive: true })
-  },
-
-  beforeUnmount(){
-    window.removeEventListener('scroll', this.onScroll)
   },
 
   methods: {
-    onScroll(){
-      this.atTop = window.scrollY <= 0
-    },
-
     // Already home: the logo glides back to the top (other pages reset the scroll on entering).
     onLogo(){
       if (this.$route.name === 'home') Events.$emit('scroll.top')
