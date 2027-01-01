@@ -84,7 +84,7 @@ export default {
     height: 100%;
     overflow: visible;
     fill: var(--g-white);
-    filter: drop-shadow(0 1px 3px rgba(19, 20, 21, .04)) drop-shadow(0 4px 12px rgba(19, 20, 21, .07));
+    filter: var(--g-float);
   }
 
   &__list { position: relative; }
