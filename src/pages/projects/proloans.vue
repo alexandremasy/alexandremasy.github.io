@@ -2,7 +2,8 @@
   <div class="case-g -proloans flow proloans">
     <!-- Intro -->
     <section class="intro bg-forest-10 pb-12 md:pb-24">
-      <div class="container-col-2 flow-s">
+      <div class="container-col-2 intro__grid">
+        <div class="flow-s">
         <h1 class="h1 text-light-90">
           <div class="text-forest-50">Pro Loans Ecosystem</div>
           <div>One credit, many hands.</div>
