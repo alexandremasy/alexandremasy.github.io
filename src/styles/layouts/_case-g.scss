@@ -37,6 +37,19 @@
     }
   }
 
+  // The scale of the case: in the right margin on desktop, level with the story; under the intro below that.
+  .intro__grid {
+    display: grid;
+    gap: 48px 64px;
+    grid-template-columns: minmax(0, 1fr);
+
+    @media (min-width: 1200px) {
+      grid-template-columns: minmax(0, 806px) 320px;
+      justify-content: space-between;
+      align-items: end;
+    }
+  }
+
   // The canvas runs down to the middle of the first visual, edge to edge.
   > .intro + figure {
     position: relative;
