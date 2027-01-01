@@ -16,7 +16,6 @@ const routes = [
     name: 'home',
     meta: {
       hue: 'orange',
-      ground: '#f4f3ee',
       canvas: '#f4f3ee',
       footerLead: 'If one of these questions is yours, let’s find out together where your market is moving.'
     }
@@ -28,8 +27,7 @@ const routes = [
     component: SaylPage, 
     name: 'case-sayl',
     meta: {
-      hue: 'teal',
-      ground: '#f4f3ee'
+      hue: 'teal'
     }
   },
   
@@ -40,7 +38,6 @@ const routes = [
     name: 'case-idf',
     meta: {
       hue: 'orange',
-      ground: '#f4f3ee'
     }
   },
   
@@ -52,7 +49,6 @@ const routes = [
     name: 'case-cdm',
     meta: {
       hue: 'blue',
-      ground: '#f4f3ee'
     }
   },
 
@@ -63,7 +59,6 @@ const routes = [
     name: 'case-myexperts',
     meta: {
       hue: 'gold',
-      ground: '#f4f3ee'
     }
   },
 
@@ -75,7 +70,6 @@ const routes = [
     name: 'case-proloans',
     meta: {
       hue: 'forest',
-      ground: '#f4f3ee',
       contact: '#006E4A'
     }
   },
