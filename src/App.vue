@@ -5,7 +5,7 @@
       name="page"
       mode="out-in"
       @before-enter="onBeforeEnter"
-      @after-enter="onAfterEnter">
+      @enter="onEnter">
       <component :is="Component" :key="route.path" />
     </transition>
   </router-view>
@@ -54,7 +54,7 @@ const REVEALED = [
   '.case-g .intro h1', '.case-g .intro .body1 > p', '.case-g .intro .body1 + div', '.case-figures',
   '.case-g > section h2', '.case-g > section p.h1', '.case-g > section .body2 > p',
   '.case-g > section h3', '.case-g > section ul > li', '.case-g > section figure',
-  '.case-g > section .media-grid', '.case-g > figure', '.case-g > section > div > div > div',
+  '.case-g > section .media-grid', '.case-g > figure', '.case-g > section:not(.intro) > div > div > div',
   '.next-case'
 ]
 
@@ -87,7 +87,8 @@ function onBeforeEnter(){
   else window.scrollTo(0, 0)
 }
 
-function onAfterEnter(el){
+// As the page comes in, not after: otherwise everything shows once, hides, then rises.
+function onEnter(el){
   autoReveal(el, REVEALED)
 }
 
