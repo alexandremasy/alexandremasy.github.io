@@ -37,8 +37,9 @@
     }
   }
 
-  // The scale of the case: in the right margin on desktop, level with the story; under the intro below that.
-  .intro__grid {
+  // The scale of the case, in the intro and in Impact: in the right margin on desktop, ending with the text;
+  // under the text below that.
+  .figures-grid {
     display: grid;
     gap: 48px 64px;
     grid-template-columns: minmax(0, 1fr);
